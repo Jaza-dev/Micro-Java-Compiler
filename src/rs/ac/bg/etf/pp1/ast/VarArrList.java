@@ -1,0 +1,71 @@
+// generated with ast extension for cup
+// version 0.8
+// 20/7/2025 6:50:2
+
+
+package rs.ac.bg.etf.pp1.ast;
+
+public class VarArrList extends VarList {
+
+    private VarList VarList;
+    private String arrName;
+
+    public VarArrList (VarList VarList, String arrName) {
+        this.VarList=VarList;
+        if(VarList!=null) VarList.setParent(this);
+        this.arrName=arrName;
+    }
+
+    public VarList getVarList() {
+        return VarList;
+    }
+
+    public void setVarList(VarList VarList) {
+        this.VarList=VarList;
+    }
+
+    public String getArrName() {
+        return arrName;
+    }
+
+    public void setArrName(String arrName) {
+        this.arrName=arrName;
+    }
+
+    public void accept(Visitor visitor) {
+        visitor.visit(this);
+    }
+
+    public void childrenAccept(Visitor visitor) {
+        if(VarList!=null) VarList.accept(visitor);
+    }
+
+    public void traverseTopDown(Visitor visitor) {
+        accept(visitor);
+        if(VarList!=null) VarList.traverseTopDown(visitor);
+    }
+
+    public void traverseBottomUp(Visitor visitor) {
+        if(VarList!=null) VarList.traverseBottomUp(visitor);
+        accept(visitor);
+    }
+
+    public String toString(String tab) {
+        StringBuffer buffer=new StringBuffer();
+        buffer.append(tab);
+        buffer.append("VarArrList(\n");
+
+        if(VarList!=null)
+            buffer.append(VarList.toString("  "+tab));
+        else
+            buffer.append(tab+"  null");
+        buffer.append("\n");
+
+        buffer.append(" "+tab+arrName);
+        buffer.append("\n");
+
+        buffer.append(tab);
+        buffer.append(") [VarArrList]");
+        return buffer.toString();
+    }
+}

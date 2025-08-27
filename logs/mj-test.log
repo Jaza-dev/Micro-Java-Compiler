@@ -1,0 +1,2069 @@
+INFO  06:49:59,092 - Compiling source file: C:\Users\jazar\Desktop\workspace\MJCompiler\test\test301.mj
+INFO  06:49:59,125 - #2 program
+INFO  06:49:59,125 - #26 test301
+INFO  06:49:59,125 - #5 const
+INFO  06:49:59,126 - #26 int
+INFO  06:49:59,127 - #26 nula
+INFO  06:49:59,127 - #6 =
+INFO  06:49:59,128 - #25 0
+INFO  06:49:59,128 - #10 ;
+INFO  06:49:59,128 - #5 const
+INFO  06:49:59,129 - #26 int
+INFO  06:49:59,129 - #26 jedan
+INFO  06:49:59,129 - #6 =
+INFO  06:49:59,129 - #25 1
+INFO  06:49:59,129 - #10 ;
+INFO  06:49:59,130 - #5 const
+INFO  06:49:59,130 - #26 int
+INFO  06:49:59,130 - #26 pet
+INFO  06:49:59,130 - #6 =
+INFO  06:49:59,130 - #25 5
+INFO  06:49:59,130 - #10 ;
+INFO  06:49:59,130 - #26 int
+INFO  06:49:59,131 - #26 niz
+INFO  06:49:59,131 - #7 [
+INFO  06:49:59,131 - #8 ]
+INFO  06:49:59,131 - #10 ;
+INFO  06:49:59,131 - #26 char
+INFO  06:49:59,132 - #26 nizch
+INFO  06:49:59,132 - #7 [
+INFO  06:49:59,132 - #8 ]
+INFO  06:49:59,132 - #10 ;
+INFO  06:49:59,132 - #26 int
+INFO  06:49:59,132 - #26 a
+INFO  06:49:59,132 - #10 ;
+INFO  06:49:59,132 - #26 set
+INFO  06:49:59,133 - #26 s1
+INFO  06:49:59,133 - #9 ,
+INFO  06:49:59,133 - #26 s2
+INFO  06:49:59,133 - #9 ,
+INFO  06:49:59,133 - #26 s3
+INFO  06:49:59,133 - #10 ;
+INFO  06:49:59,133 - #3 {
+INFO  06:49:59,133 - #11 void
+INFO  06:49:59,133 - #26 main
+INFO  06:49:59,134 - #12 (
+INFO  06:49:59,134 - #13 )
+INFO  06:49:59,134 - #26 int
+INFO  06:49:59,134 - #26 bodovi
+INFO  06:49:59,134 - #10 ;
+INFO  06:49:59,134 - #26 int
+INFO  06:49:59,134 - #26 temp
+INFO  06:49:59,135 - #10 ;
+INFO  06:49:59,135 - #3 {
+INFO  06:49:59,135 - #26 bodovi
+INFO  06:49:59,135 - #6 =
+INFO  06:49:59,135 - #25 0
+INFO  06:49:59,136 - #10 ;
+INFO  06:49:59,137 - #26 bodovi
+INFO  06:49:59,137 - #16 ++
+INFO  06:49:59,137 - #10 ;
+INFO  06:49:59,137 - #26 bodovi
+INFO  06:49:59,137 - #6 =
+INFO  06:49:59,137 - #26 bodovi
+INFO  06:49:59,137 - #19 +
+INFO  06:49:59,138 - #26 jedan
+INFO  06:49:59,139 - #10 ;
+INFO  06:49:59,139 - #26 bodovi
+INFO  06:49:59,139 - #6 =
+INFO  06:49:59,139 - #26 bodovi
+INFO  06:49:59,139 - #21 *
+INFO  06:49:59,139 - #26 pet
+INFO  06:49:59,141 - #10 ;
+INFO  06:49:59,141 - #26 bodovi
+INFO  06:49:59,141 - #17 --
+INFO  06:49:59,141 - #10 ;
+INFO  06:49:59,141 - #15 print
+INFO  06:49:59,141 - #12 (
+INFO  06:49:59,141 - #26 bodovi
+INFO  06:49:59,141 - #13 )
+INFO  06:49:59,141 - #10 ;
+INFO  06:49:59,141 - #15 print
+INFO  06:49:59,141 - #12 (
+INFO  06:49:59,142 - #26 eol
+INFO  06:49:59,142 - #13 )
+INFO  06:49:59,142 - #10 ;
+INFO  06:49:59,142 - #26 niz
+INFO  06:49:59,142 - #6 =
+INFO  06:49:59,142 - #18 new
+INFO  06:49:59,142 - #26 int
+INFO  06:49:59,142 - #7 [
+INFO  06:49:59,142 - #25 3
+INFO  06:49:59,142 - #8 ]
+INFO  06:49:59,142 - #10 ;
+INFO  06:49:59,143 - #26 niz
+INFO  06:49:59,143 - #7 [
+INFO  06:49:59,143 - #26 nula
+INFO  06:49:59,143 - #8 ]
+INFO  06:49:59,143 - #6 =
+INFO  06:49:59,143 - #25 2
+INFO  06:49:59,143 - #10 ;
+INFO  06:49:59,143 - #26 niz
+INFO  06:49:59,144 - #7 [
+INFO  06:49:59,144 - #26 jedan
+INFO  06:49:59,144 - #8 ]
+INFO  06:49:59,144 - #6 =
+INFO  06:49:59,144 - #25 3
+INFO  06:49:59,144 - #10 ;
+INFO  06:49:59,144 - #26 niz
+INFO  06:49:59,144 - #7 [
+INFO  06:49:59,144 - #26 niz
+INFO  06:49:59,145 - #7 [
+INFO  06:49:59,145 - #26 nula
+INFO  06:49:59,145 - #8 ]
+INFO  06:49:59,145 - #8 ]
+INFO  06:49:59,145 - #6 =
+INFO  06:49:59,145 - #26 niz
+INFO  06:49:59,145 - #7 [
+INFO  06:49:59,146 - #25 1
+INFO  06:49:59,146 - #8 ]
+INFO  06:49:59,146 - #21 *
+INFO  06:49:59,146 - #25 4
+INFO  06:49:59,146 - #10 ;
+INFO  06:49:59,146 - #26 bodovi
+INFO  06:49:59,146 - #6 =
+INFO  06:49:59,146 - #26 niz
+INFO  06:49:59,146 - #7 [
+INFO  06:49:59,146 - #25 2
+INFO  06:49:59,147 - #8 ]
+INFO  06:49:59,147 - #22 /
+INFO  06:49:59,147 - #26 niz
+INFO  06:49:59,148 - #7 [
+INFO  06:49:59,148 - #25 0
+INFO  06:49:59,148 - #8 ]
+INFO  06:49:59,148 - #10 ;
+INFO  06:49:59,148 - #15 print
+INFO  06:49:59,148 - #12 (
+INFO  06:49:59,149 - #26 bodovi
+INFO  06:49:59,149 - #13 )
+INFO  06:49:59,149 - #10 ;
+INFO  06:49:59,149 - #15 print
+INFO  06:49:59,149 - #12 (
+INFO  06:49:59,149 - #26 eol
+INFO  06:49:59,149 - #13 )
+INFO  06:49:59,149 - #10 ;
+INFO  06:49:59,149 - #15 print
+INFO  06:49:59,149 - #12 (
+INFO  06:49:59,150 - #26 niz
+INFO  06:49:59,150 - #7 [
+INFO  06:49:59,150 - #25 2
+INFO  06:49:59,150 - #8 ]
+INFO  06:49:59,150 - #13 )
+INFO  06:49:59,150 - #10 ;
+INFO  06:49:59,150 - #15 print
+INFO  06:49:59,150 - #12 (
+INFO  06:49:59,150 - #26 eol
+INFO  06:49:59,150 - #13 )
+INFO  06:49:59,150 - #10 ;
+INFO  06:49:59,151 - #26 nizch
+INFO  06:49:59,151 - #6 =
+INFO  06:49:59,151 - #18 new
+INFO  06:49:59,151 - #26 char
+INFO  06:49:59,151 - #7 [
+INFO  06:49:59,151 - #25 3
+INFO  06:49:59,151 - #8 ]
+INFO  06:49:59,152 - #10 ;
+INFO  06:49:59,152 - #26 nizch
+INFO  06:49:59,152 - #7 [
+INFO  06:49:59,152 - #25 0
+INFO  06:49:59,152 - #8 ]
+INFO  06:49:59,152 - #6 =
+INFO  06:49:59,152 - #27 a
+INFO  06:49:59,152 - #10 ;
+INFO  06:49:59,152 - #26 nizch
+INFO  06:49:59,152 - #7 [
+INFO  06:49:59,152 - #26 jedan
+INFO  06:49:59,152 - #8 ]
+INFO  06:49:59,153 - #6 =
+INFO  06:49:59,153 - #27 b
+INFO  06:49:59,153 - #10 ;
+INFO  06:49:59,153 - #26 nizch
+INFO  06:49:59,153 - #7 [
+INFO  06:49:59,153 - #26 pet
+INFO  06:49:59,153 - #20 -
+INFO  06:49:59,153 - #25 3
+INFO  06:49:59,154 - #8 ]
+INFO  06:49:59,154 - #6 =
+INFO  06:49:59,154 - #27 c
+INFO  06:49:59,154 - #10 ;
+INFO  06:49:59,154 - #15 print
+INFO  06:49:59,154 - #12 (
+INFO  06:49:59,154 - #26 nizch
+INFO  06:49:59,154 - #7 [
+INFO  06:49:59,154 - #25 1
+INFO  06:49:59,155 - #8 ]
+INFO  06:49:59,155 - #13 )
+INFO  06:49:59,155 - #10 ;
+INFO  06:49:59,155 - #15 print
+INFO  06:49:59,155 - #12 (
+INFO  06:49:59,155 - #26 eol
+INFO  06:49:59,155 - #13 )
+INFO  06:49:59,155 - #10 ;
+INFO  06:49:59,155 - #15 print
+INFO  06:49:59,155 - #12 (
+INFO  06:49:59,155 - #26 nizch
+INFO  06:49:59,155 - #7 [
+INFO  06:49:59,155 - #26 jedan
+INFO  06:49:59,155 - #21 *
+INFO  06:49:59,156 - #25 2
+INFO  06:49:59,156 - #8 ]
+INFO  06:49:59,156 - #13 )
+INFO  06:49:59,156 - #10 ;
+INFO  06:49:59,156 - #15 print
+INFO  06:49:59,156 - #12 (
+INFO  06:49:59,156 - #26 eol
+INFO  06:49:59,156 - #13 )
+INFO  06:49:59,156 - #10 ;
+INFO  06:49:59,156 - #15 print
+INFO  06:49:59,156 - #12 (
+INFO  06:49:59,156 - #26 ord
+INFO  06:49:59,156 - #12 (
+INFO  06:49:59,156 - #26 nizch
+INFO  06:49:59,157 - #7 [
+INFO  06:49:59,157 - #25 0
+INFO  06:49:59,157 - #8 ]
+INFO  06:49:59,157 - #13 )
+INFO  06:49:59,157 - #13 )
+INFO  06:49:59,157 - #10 ;
+INFO  06:49:59,157 - #26 a
+INFO  06:49:59,157 - #6 =
+INFO  06:49:59,158 - #25 1
+INFO  06:49:59,158 - #10 ;
+INFO  06:49:59,158 - #14 read
+INFO  06:49:59,158 - #12 (
+INFO  06:49:59,158 - #26 bodovi
+INFO  06:49:59,158 - #13 )
+INFO  06:49:59,158 - #10 ;
+INFO  06:49:59,158 - #26 bodovi
+INFO  06:49:59,158 - #6 =
+INFO  06:49:59,158 - #20 -
+INFO  06:49:59,158 - #26 bodovi
+INFO  06:49:59,158 - #19 +
+INFO  06:49:59,159 - #12 (
+INFO  06:49:59,159 - #26 pet
+INFO  06:49:59,159 - #21 *
+INFO  06:49:59,159 - #26 a
+INFO  06:49:59,159 - #22 /
+INFO  06:49:59,159 - #25 2
+INFO  06:49:59,159 - #20 -
+INFO  06:49:59,159 - #26 nula
+INFO  06:49:59,159 - #13 )
+INFO  06:49:59,159 - #21 *
+INFO  06:49:59,159 - #26 bodovi
+INFO  06:49:59,159 - #20 -
+INFO  06:49:59,159 - #12 (
+INFO  06:49:59,159 - #25 3
+INFO  06:49:59,160 - #23 %
+INFO  06:49:59,160 - #25 2
+INFO  06:49:59,161 - #19 +
+INFO  06:49:59,161 - #25 3
+INFO  06:49:59,161 - #21 *
+INFO  06:49:59,161 - #25 2
+INFO  06:49:59,161 - #20 -
+INFO  06:49:59,161 - #25 7
+INFO  06:49:59,161 - #13 )
+INFO  06:49:59,161 - #10 ;
+INFO  06:49:59,161 - #15 print
+INFO  06:49:59,161 - #12 (
+INFO  06:49:59,161 - #26 bodovi
+INFO  06:49:59,161 - #13 )
+INFO  06:49:59,161 - #10 ;
+INFO  06:49:59,162 - #26 niz
+INFO  06:49:59,162 - #7 [
+INFO  06:49:59,162 - #25 0
+INFO  06:49:59,162 - #8 ]
+INFO  06:49:59,162 - #6 =
+INFO  06:49:59,162 - #25 1
+INFO  06:49:59,162 - #10 ;
+INFO  06:49:59,162 - #26 niz
+INFO  06:49:59,162 - #7 [
+INFO  06:49:59,162 - #25 1
+INFO  06:49:59,162 - #8 ]
+INFO  06:49:59,162 - #6 =
+INFO  06:49:59,163 - #25 2
+INFO  06:49:59,163 - #10 ;
+INFO  06:49:59,163 - #26 niz
+INFO  06:49:59,163 - #7 [
+INFO  06:49:59,163 - #25 2
+INFO  06:49:59,163 - #8 ]
+INFO  06:49:59,163 - #6 =
+INFO  06:49:59,163 - #25 3
+INFO  06:49:59,163 - #10 ;
+INFO  06:49:59,163 - #26 s1
+INFO  06:49:59,163 - #6 =
+INFO  06:49:59,163 - #18 new
+INFO  06:49:59,163 - #26 set
+INFO  06:49:59,164 - #7 [
+INFO  06:49:59,164 - #25 5
+INFO  06:49:59,164 - #8 ]
+INFO  06:49:59,164 - #10 ;
+INFO  06:49:59,164 - #26 s2
+INFO  06:49:59,164 - #6 =
+INFO  06:49:59,164 - #18 new
+INFO  06:49:59,164 - #26 set
+INFO  06:49:59,164 - #7 [
+INFO  06:49:59,164 - #25 5
+INFO  06:49:59,164 - #8 ]
+INFO  06:49:59,164 - #10 ;
+INFO  06:49:59,164 - #26 s3
+INFO  06:49:59,164 - #6 =
+INFO  06:49:59,164 - #18 new
+INFO  06:49:59,164 - #26 set
+INFO  06:49:59,164 - #7 [
+INFO  06:49:59,165 - #25 10
+INFO  06:49:59,165 - #8 ]
+INFO  06:49:59,165 - #10 ;
+INFO  06:49:59,165 - #26 addAll
+INFO  06:49:59,165 - #12 (
+INFO  06:49:59,165 - #26 s1
+INFO  06:49:59,165 - #9 ,
+INFO  06:49:59,165 - #26 niz
+INFO  06:49:59,165 - #13 )
+INFO  06:49:59,165 - #10 ;
+INFO  06:49:59,166 - #26 add
+INFO  06:49:59,166 - #12 (
+INFO  06:49:59,166 - #26 s2
+INFO  06:49:59,166 - #9 ,
+INFO  06:49:59,166 - #25 3
+INFO  06:49:59,166 - #13 )
+INFO  06:49:59,166 - #10 ;
+INFO  06:49:59,166 - #26 add
+INFO  06:49:59,166 - #12 (
+INFO  06:49:59,166 - #26 s2
+INFO  06:49:59,166 - #9 ,
+INFO  06:49:59,166 - #25 4
+INFO  06:49:59,166 - #13 )
+INFO  06:49:59,167 - #10 ;
+INFO  06:49:59,167 - #26 add
+INFO  06:49:59,167 - #12 (
+INFO  06:49:59,167 - #26 s2
+INFO  06:49:59,167 - #9 ,
+INFO  06:49:59,167 - #25 5
+INFO  06:49:59,167 - #13 )
+INFO  06:49:59,167 - #10 ;
+INFO  06:49:59,167 - #26 s3
+INFO  06:49:59,168 - #6 =
+INFO  06:49:59,168 - #26 s1
+INFO  06:49:59,168 - #24 union
+INFO  06:49:59,168 - #26 s2
+INFO  06:49:59,169 - #10 ;
+INFO  06:49:59,170 - #15 print
+INFO  06:49:59,170 - #12 (
+INFO  06:49:59,170 - #26 s3
+INFO  06:49:59,170 - #13 )
+INFO  06:49:59,170 - #10 ;
+INFO  06:49:59,170 - #15 print
+INFO  06:49:59,170 - #12 (
+INFO  06:49:59,170 - #26 eol
+INFO  06:49:59,170 - #13 )
+INFO  06:49:59,170 - #10 ;
+INFO  06:49:59,170 - #26 niz
+INFO  06:49:59,170 - #7 [
+INFO  06:49:59,170 - #25 0
+INFO  06:49:59,170 - #8 ]
+INFO  06:49:59,171 - #6 =
+INFO  06:49:59,171 - #25 5
+INFO  06:49:59,171 - #10 ;
+INFO  06:49:59,171 - #26 niz
+INFO  06:49:59,171 - #7 [
+INFO  06:49:59,171 - #25 1
+INFO  06:49:59,171 - #8 ]
+INFO  06:49:59,171 - #6 =
+INFO  06:49:59,171 - #25 5
+INFO  06:49:59,171 - #10 ;
+INFO  06:49:59,171 - #26 niz
+INFO  06:49:59,171 - #7 [
+INFO  06:49:59,171 - #25 2
+INFO  06:49:59,171 - #8 ]
+INFO  06:49:59,171 - #6 =
+INFO  06:49:59,172 - #25 10
+INFO  06:49:59,172 - #10 ;
+INFO  06:49:59,172 - #26 s1
+INFO  06:49:59,172 - #6 =
+INFO  06:49:59,172 - #18 new
+INFO  06:49:59,172 - #26 set
+INFO  06:49:59,172 - #7 [
+INFO  06:49:59,172 - #25 5
+INFO  06:49:59,172 - #8 ]
+INFO  06:49:59,172 - #10 ;
+INFO  06:49:59,172 - #26 s2
+INFO  06:49:59,172 - #6 =
+INFO  06:49:59,172 - #18 new
+INFO  06:49:59,172 - #26 set
+INFO  06:49:59,173 - #7 [
+INFO  06:49:59,173 - #25 5
+INFO  06:49:59,173 - #8 ]
+INFO  06:49:59,173 - #10 ;
+INFO  06:49:59,173 - #26 s3
+INFO  06:49:59,173 - #6 =
+INFO  06:49:59,173 - #18 new
+INFO  06:49:59,173 - #26 set
+INFO  06:49:59,173 - #7 [
+INFO  06:49:59,173 - #25 10
+INFO  06:49:59,173 - #8 ]
+INFO  06:49:59,173 - #10 ;
+INFO  06:49:59,173 - #26 addAll
+INFO  06:49:59,173 - #12 (
+INFO  06:49:59,173 - #26 s1
+INFO  06:49:59,173 - #9 ,
+INFO  06:49:59,173 - #26 niz
+INFO  06:49:59,174 - #13 )
+INFO  06:49:59,174 - #10 ;
+INFO  06:49:59,174 - #14 read
+INFO  06:49:59,174 - #12 (
+INFO  06:49:59,174 - #26 temp
+INFO  06:49:59,174 - #13 )
+INFO  06:49:59,174 - #10 ;
+INFO  06:49:59,174 - #26 add
+INFO  06:49:59,174 - #12 (
+INFO  06:49:59,174 - #26 s2
+INFO  06:49:59,174 - #9 ,
+INFO  06:49:59,174 - #26 temp
+INFO  06:49:59,174 - #13 )
+INFO  06:49:59,174 - #10 ;
+INFO  06:49:59,175 - #14 read
+INFO  06:49:59,175 - #12 (
+INFO  06:49:59,175 - #26 temp
+INFO  06:49:59,175 - #13 )
+INFO  06:49:59,175 - #10 ;
+INFO  06:49:59,175 - #26 add
+INFO  06:49:59,175 - #12 (
+INFO  06:49:59,175 - #26 s2
+INFO  06:49:59,175 - #9 ,
+INFO  06:49:59,175 - #26 temp
+INFO  06:49:59,175 - #13 )
+INFO  06:49:59,175 - #10 ;
+INFO  06:49:59,175 - #14 read
+INFO  06:49:59,175 - #12 (
+INFO  06:49:59,175 - #26 temp
+INFO  06:49:59,175 - #13 )
+INFO  06:49:59,176 - #10 ;
+INFO  06:49:59,176 - #26 add
+INFO  06:49:59,176 - #12 (
+INFO  06:49:59,176 - #26 s2
+INFO  06:49:59,176 - #9 ,
+INFO  06:49:59,176 - #26 temp
+INFO  06:49:59,176 - #13 )
+INFO  06:49:59,176 - #10 ;
+INFO  06:49:59,176 - #26 s3
+INFO  06:49:59,176 - #6 =
+INFO  06:49:59,176 - #26 s1
+INFO  06:49:59,176 - #24 union
+INFO  06:49:59,176 - #26 s2
+INFO  06:49:59,176 - #10 ;
+INFO  06:49:59,176 - #15 print
+INFO  06:49:59,176 - #12 (
+INFO  06:49:59,177 - #26 s3
+INFO  06:49:59,177 - #13 )
+INFO  06:49:59,177 - #10 ;
+INFO  06:49:59,177 - #4 }
+INFO  06:49:59,177 - #4 }
+INFO  06:49:59,196 - Program(
+  ProgName(
+   test301
+  ) [ProgName]
+  ProgVarDecl(
+    ProgVarDecl(
+      ProgVarDecl(
+        ProgVarDecl(
+          ProgConstDecl(
+            ProgConstDecl(
+              ProgConstDecl(
+                ProgNoDecl(
+                  Epsilon(
+                  ) [Epsilon]
+                ) [ProgNoDecl]
+                ConstDecl(
+                  Type(
+                   int
+                  ) [Type]
+                 nula
+                  ConstNum(
+                   0
+                  ) [ConstNum]
+                  ConstListEmpty(
+                    Epsilon(
+                    ) [Epsilon]
+                  ) [ConstListEmpty]
+                ) [ConstDecl]
+              ) [ProgConstDecl]
+              ConstDecl(
+                Type(
+                 int
+                ) [Type]
+               jedan
+                ConstNum(
+                 1
+                ) [ConstNum]
+                ConstListEmpty(
+                  Epsilon(
+                  ) [Epsilon]
+                ) [ConstListEmpty]
+              ) [ConstDecl]
+            ) [ProgConstDecl]
+            ConstDecl(
+              Type(
+               int
+              ) [Type]
+             pet
+              ConstNum(
+               5
+              ) [ConstNum]
+              ConstListEmpty(
+                Epsilon(
+                ) [Epsilon]
+              ) [ConstListEmpty]
+            ) [ConstDecl]
+          ) [ProgConstDecl]
+          VarArrDecl(
+            Type(
+             int
+            ) [Type]
+           niz
+            EmptyVarList(
+              Epsilon(
+              ) [Epsilon]
+            ) [EmptyVarList]
+          ) [VarArrDecl]
+        ) [ProgVarDecl]
+        VarArrDecl(
+          Type(
+           char
+          ) [Type]
+         nizch
+          EmptyVarList(
+            Epsilon(
+            ) [Epsilon]
+          ) [EmptyVarList]
+        ) [VarArrDecl]
+      ) [ProgVarDecl]
+      VarNoArrDecl(
+        Type(
+         int
+        ) [Type]
+       a
+        EmptyVarList(
+          Epsilon(
+          ) [Epsilon]
+        ) [EmptyVarList]
+      ) [VarNoArrDecl]
+    ) [ProgVarDecl]
+    VarNoArrDecl(
+      Type(
+       set
+      ) [Type]
+     s1
+      VarNoArrList(
+        VarNoArrList(
+          EmptyVarList(
+            Epsilon(
+            ) [Epsilon]
+          ) [EmptyVarList]
+         s2
+        ) [VarNoArrList]
+       s3
+      ) [VarNoArrList]
+    ) [VarNoArrDecl]
+  ) [ProgVarDecl]
+  MethodDecl(
+    MainMethodSignature(
+     main
+    ) [MainMethodSignature]
+    VariableDeclList(
+      VariableDeclList(
+        VarDeclListEmpty(
+          Epsilon(
+          ) [Epsilon]
+        ) [VarDeclListEmpty]
+        VarNoArrDecl(
+          Type(
+           int
+          ) [Type]
+         bodovi
+          EmptyVarList(
+            Epsilon(
+            ) [Epsilon]
+          ) [EmptyVarList]
+        ) [VarNoArrDecl]
+      ) [VariableDeclList]
+      VarNoArrDecl(
+        Type(
+         int
+        ) [Type]
+       temp
+        EmptyVarList(
+          Epsilon(
+          ) [Epsilon]
+        ) [EmptyVarList]
+      ) [VarNoArrDecl]
+    ) [VariableDeclList]
+    StatementListNotEmpty(
+      StatementListNotEmpty(
+        StatementListNotEmpty(
+          StatementListNotEmpty(
+            StatementListNotEmpty(
+              StatementListNotEmpty(
+                StatementListNotEmpty(
+                  StatementListNotEmpty(
+                    StatementListNotEmpty(
+                      StatementListNotEmpty(
+                        StatementListNotEmpty(
+                          StatementListNotEmpty(
+                            StatementListNotEmpty(
+                              StatementListNotEmpty(
+                                StatementListNotEmpty(
+                                  StatementListNotEmpty(
+                                    StatementListNotEmpty(
+                                      StatementListNotEmpty(
+                                        StatementListNotEmpty(
+                                          StatementListNotEmpty(
+                                            StatementListNotEmpty(
+                                              StatementListNotEmpty(
+                                                StatementListNotEmpty(
+                                                  StatementListNotEmpty(
+                                                    StatementListNotEmpty(
+                                                      StatementListNotEmpty(
+                                                        StatementListNotEmpty(
+                                                          StatementListNotEmpty(
+                                                            StatementListNotEmpty(
+                                                              StatementListNotEmpty(
+                                                                StatementListNotEmpty(
+                                                                  StatementListNotEmpty(
+                                                                    StatementListNotEmpty(
+                                                                      StatementListNotEmpty(
+                                                                        StatementListNotEmpty(
+                                                                          StatementListNotEmpty(
+                                                                            StatementListNotEmpty(
+                                                                              StatementListNotEmpty(
+                                                                                StatementListNotEmpty(
+                                                                                  StatementListNotEmpty(
+                                                                                    StatementListNotEmpty(
+                                                                                      StatementListNotEmpty(
+                                                                                        StatementListNotEmpty(
+                                                                                          StatementListNotEmpty(
+                                                                                            StatementListNotEmpty(
+                                                                                              StatementListNotEmpty(
+                                                                                                StatementListNotEmpty(
+                                                                                                  StatementListNotEmpty(
+                                                                                                    StatementListNotEmpty(
+                                                                                                      StatementListNotEmpty(
+                                                                                                        StatementListNotEmpty(
+                                                                                                          StatementListNotEmpty(
+                                                                                                            StatementListNotEmpty(
+                                                                                                              StatementListNotEmpty(
+                                                                                                                StatementListNotEmpty(
+                                                                                                                  StatementListNotEmpty(
+                                                                                                                    StatementListNotEmpty(
+                                                                                                                      StatementListEmpty(
+                                                                                                                        Epsilon(
+                                                                                                                        ) [Epsilon]
+                                                                                                                      ) [StatementListEmpty]
+                                                                                                                      StatementDesignator(
+                                                                                                                        DesignatorStatementAssign(
+                                                                                                                          DesignatorIdent(
+                                                                                                                           bodovi
+                                                                                                                          ) [DesignatorIdent]
+                                                                                                                          Assign(
+                                                                                                                          ) [Assign]
+                                                                                                                          ExprRegular(
+                                                                                                                            TermNoMul(
+                                                                                                                              FactorNumber(
+                                                                                                                               0
+                                                                                                                              ) [FactorNumber]
+                                                                                                                            ) [TermNoMul]
+                                                                                                                          ) [ExprRegular]
+                                                                                                                        ) [DesignatorStatementAssign]
+                                                                                                                      ) [StatementDesignator]
+                                                                                                                    ) [StatementListNotEmpty]
+                                                                                                                    StatementDesignator(
+                                                                                                                      DesignatorStatementInc(
+                                                                                                                        DesignatorIdent(
+                                                                                                                         bodovi
+                                                                                                                        ) [DesignatorIdent]
+                                                                                                                      ) [DesignatorStatementInc]
+                                                                                                                    ) [StatementDesignator]
+                                                                                                                  ) [StatementListNotEmpty]
+                                                                                                                  StatementDesignator(
+                                                                                                                    DesignatorStatementAssign(
+                                                                                                                      DesignatorIdent(
+                                                                                                                       bodovi
+                                                                                                                      ) [DesignatorIdent]
+                                                                                                                      Assign(
+                                                                                                                      ) [Assign]
+                                                                                                                      ExprAdd(
+                                                                                                                        ExprRegular(
+                                                                                                                          TermNoMul(
+                                                                                                                            FactorDesignator(
+                                                                                                                              DesignatorIdent(
+                                                                                                                               bodovi
+                                                                                                                              ) [DesignatorIdent]
+                                                                                                                            ) [FactorDesignator]
+                                                                                                                          ) [TermNoMul]
+                                                                                                                        ) [ExprRegular]
+                                                                                                                        Plus(
+                                                                                                                        ) [Plus]
+                                                                                                                        TermNoMul(
+                                                                                                                          FactorDesignator(
+                                                                                                                            DesignatorIdent(
+                                                                                                                             jedan
+                                                                                                                            ) [DesignatorIdent]
+                                                                                                                          ) [FactorDesignator]
+                                                                                                                        ) [TermNoMul]
+                                                                                                                      ) [ExprAdd]
+                                                                                                                    ) [DesignatorStatementAssign]
+                                                                                                                  ) [StatementDesignator]
+                                                                                                                ) [StatementListNotEmpty]
+                                                                                                                StatementDesignator(
+                                                                                                                  DesignatorStatementAssign(
+                                                                                                                    DesignatorIdent(
+                                                                                                                     bodovi
+                                                                                                                    ) [DesignatorIdent]
+                                                                                                                    Assign(
+                                                                                                                    ) [Assign]
+                                                                                                                    ExprRegular(
+                                                                                                                      TermMul(
+                                                                                                                        TermNoMul(
+                                                                                                                          FactorDesignator(
+                                                                                                                            DesignatorIdent(
+                                                                                                                             bodovi
+                                                                                                                            ) [DesignatorIdent]
+                                                                                                                          ) [FactorDesignator]
+                                                                                                                        ) [TermNoMul]
+                                                                                                                        Mul(
+                                                                                                                        ) [Mul]
+                                                                                                                        FactorDesignator(
+                                                                                                                          DesignatorIdent(
+                                                                                                                           pet
+                                                                                                                          ) [DesignatorIdent]
+                                                                                                                        ) [FactorDesignator]
+                                                                                                                      ) [TermMul]
+                                                                                                                    ) [ExprRegular]
+                                                                                                                  ) [DesignatorStatementAssign]
+                                                                                                                ) [StatementDesignator]
+                                                                                                              ) [StatementListNotEmpty]
+                                                                                                              StatementDesignator(
+                                                                                                                DesignatorStatementDec(
+                                                                                                                  DesignatorIdent(
+                                                                                                                   bodovi
+                                                                                                                  ) [DesignatorIdent]
+                                                                                                                ) [DesignatorStatementDec]
+                                                                                                              ) [StatementDesignator]
+                                                                                                            ) [StatementListNotEmpty]
+                                                                                                            PrintStatement(
+                                                                                                              ExprRegular(
+                                                                                                                TermNoMul(
+                                                                                                                  FactorDesignator(
+                                                                                                                    DesignatorIdent(
+                                                                                                                     bodovi
+                                                                                                                    ) [DesignatorIdent]
+                                                                                                                  ) [FactorDesignator]
+                                                                                                                ) [TermNoMul]
+                                                                                                              ) [ExprRegular]
+                                                                                                            ) [PrintStatement]
+                                                                                                          ) [StatementListNotEmpty]
+                                                                                                          PrintStatement(
+                                                                                                            ExprRegular(
+                                                                                                              TermNoMul(
+                                                                                                                FactorDesignator(
+                                                                                                                  DesignatorIdent(
+                                                                                                                   eol
+                                                                                                                  ) [DesignatorIdent]
+                                                                                                                ) [FactorDesignator]
+                                                                                                              ) [TermNoMul]
+                                                                                                            ) [ExprRegular]
+                                                                                                          ) [PrintStatement]
+                                                                                                        ) [StatementListNotEmpty]
+                                                                                                        StatementDesignator(
+                                                                                                          DesignatorStatementAssign(
+                                                                                                            DesignatorIdent(
+                                                                                                             niz
+                                                                                                            ) [DesignatorIdent]
+                                                                                                            Assign(
+                                                                                                            ) [Assign]
+                                                                                                            ExprRegular(
+                                                                                                              TermNoMul(
+                                                                                                                FactorNew(
+                                                                                                                  Type(
+                                                                                                                   int
+                                                                                                                  ) [Type]
+                                                                                                                  ExprRegular(
+                                                                                                                    TermNoMul(
+                                                                                                                      FactorNumber(
+                                                                                                                       3
+                                                                                                                      ) [FactorNumber]
+                                                                                                                    ) [TermNoMul]
+                                                                                                                  ) [ExprRegular]
+                                                                                                                ) [FactorNew]
+                                                                                                              ) [TermNoMul]
+                                                                                                            ) [ExprRegular]
+                                                                                                          ) [DesignatorStatementAssign]
+                                                                                                        ) [StatementDesignator]
+                                                                                                      ) [StatementListNotEmpty]
+                                                                                                      StatementDesignator(
+                                                                                                        DesignatorStatementAssign(
+                                                                                                          DesignatorArr(
+                                                                                                            DesignatorIdent(
+                                                                                                             niz
+                                                                                                            ) [DesignatorIdent]
+                                                                                                            ExprRegular(
+                                                                                                              TermNoMul(
+                                                                                                                FactorDesignator(
+                                                                                                                  DesignatorIdent(
+                                                                                                                   nula
+                                                                                                                  ) [DesignatorIdent]
+                                                                                                                ) [FactorDesignator]
+                                                                                                              ) [TermNoMul]
+                                                                                                            ) [ExprRegular]
+                                                                                                          ) [DesignatorArr]
+                                                                                                          Assign(
+                                                                                                          ) [Assign]
+                                                                                                          ExprRegular(
+                                                                                                            TermNoMul(
+                                                                                                              FactorNumber(
+                                                                                                               2
+                                                                                                              ) [FactorNumber]
+                                                                                                            ) [TermNoMul]
+                                                                                                          ) [ExprRegular]
+                                                                                                        ) [DesignatorStatementAssign]
+                                                                                                      ) [StatementDesignator]
+                                                                                                    ) [StatementListNotEmpty]
+                                                                                                    StatementDesignator(
+                                                                                                      DesignatorStatementAssign(
+                                                                                                        DesignatorArr(
+                                                                                                          DesignatorIdent(
+                                                                                                           niz
+                                                                                                          ) [DesignatorIdent]
+                                                                                                          ExprRegular(
+                                                                                                            TermNoMul(
+                                                                                                              FactorDesignator(
+                                                                                                                DesignatorIdent(
+                                                                                                                 jedan
+                                                                                                                ) [DesignatorIdent]
+                                                                                                              ) [FactorDesignator]
+                                                                                                            ) [TermNoMul]
+                                                                                                          ) [ExprRegular]
+                                                                                                        ) [DesignatorArr]
+                                                                                                        Assign(
+                                                                                                        ) [Assign]
+                                                                                                        ExprRegular(
+                                                                                                          TermNoMul(
+                                                                                                            FactorNumber(
+                                                                                                             3
+                                                                                                            ) [FactorNumber]
+                                                                                                          ) [TermNoMul]
+                                                                                                        ) [ExprRegular]
+                                                                                                      ) [DesignatorStatementAssign]
+                                                                                                    ) [StatementDesignator]
+                                                                                                  ) [StatementListNotEmpty]
+                                                                                                  StatementDesignator(
+                                                                                                    DesignatorStatementAssign(
+                                                                                                      DesignatorArr(
+                                                                                                        DesignatorIdent(
+                                                                                                         niz
+                                                                                                        ) [DesignatorIdent]
+                                                                                                        ExprRegular(
+                                                                                                          TermNoMul(
+                                                                                                            FactorDesignator(
+                                                                                                              DesignatorArr(
+                                                                                                                DesignatorIdent(
+                                                                                                                 niz
+                                                                                                                ) [DesignatorIdent]
+                                                                                                                ExprRegular(
+                                                                                                                  TermNoMul(
+                                                                                                                    FactorDesignator(
+                                                                                                                      DesignatorIdent(
+                                                                                                                       nula
+                                                                                                                      ) [DesignatorIdent]
+                                                                                                                    ) [FactorDesignator]
+                                                                                                                  ) [TermNoMul]
+                                                                                                                ) [ExprRegular]
+                                                                                                              ) [DesignatorArr]
+                                                                                                            ) [FactorDesignator]
+                                                                                                          ) [TermNoMul]
+                                                                                                        ) [ExprRegular]
+                                                                                                      ) [DesignatorArr]
+                                                                                                      Assign(
+                                                                                                      ) [Assign]
+                                                                                                      ExprRegular(
+                                                                                                        TermMul(
+                                                                                                          TermNoMul(
+                                                                                                            FactorDesignator(
+                                                                                                              DesignatorArr(
+                                                                                                                DesignatorIdent(
+                                                                                                                 niz
+                                                                                                                ) [DesignatorIdent]
+                                                                                                                ExprRegular(
+                                                                                                                  TermNoMul(
+                                                                                                                    FactorNumber(
+                                                                                                                     1
+                                                                                                                    ) [FactorNumber]
+                                                                                                                  ) [TermNoMul]
+                                                                                                                ) [ExprRegular]
+                                                                                                              ) [DesignatorArr]
+                                                                                                            ) [FactorDesignator]
+                                                                                                          ) [TermNoMul]
+                                                                                                          Mul(
+                                                                                                          ) [Mul]
+                                                                                                          FactorNumber(
+                                                                                                           4
+                                                                                                          ) [FactorNumber]
+                                                                                                        ) [TermMul]
+                                                                                                      ) [ExprRegular]
+                                                                                                    ) [DesignatorStatementAssign]
+                                                                                                  ) [StatementDesignator]
+                                                                                                ) [StatementListNotEmpty]
+                                                                                                StatementDesignator(
+                                                                                                  DesignatorStatementAssign(
+                                                                                                    DesignatorIdent(
+                                                                                                     bodovi
+                                                                                                    ) [DesignatorIdent]
+                                                                                                    Assign(
+                                                                                                    ) [Assign]
+                                                                                                    ExprRegular(
+                                                                                                      TermMul(
+                                                                                                        TermNoMul(
+                                                                                                          FactorDesignator(
+                                                                                                            DesignatorArr(
+                                                                                                              DesignatorIdent(
+                                                                                                               niz
+                                                                                                              ) [DesignatorIdent]
+                                                                                                              ExprRegular(
+                                                                                                                TermNoMul(
+                                                                                                                  FactorNumber(
+                                                                                                                   2
+                                                                                                                  ) [FactorNumber]
+                                                                                                                ) [TermNoMul]
+                                                                                                              ) [ExprRegular]
+                                                                                                            ) [DesignatorArr]
+                                                                                                          ) [FactorDesignator]
+                                                                                                        ) [TermNoMul]
+                                                                                                        Div(
+                                                                                                        ) [Div]
+                                                                                                        FactorDesignator(
+                                                                                                          DesignatorArr(
+                                                                                                            DesignatorIdent(
+                                                                                                             niz
+                                                                                                            ) [DesignatorIdent]
+                                                                                                            ExprRegular(
+                                                                                                              TermNoMul(
+                                                                                                                FactorNumber(
+                                                                                                                 0
+                                                                                                                ) [FactorNumber]
+                                                                                                              ) [TermNoMul]
+                                                                                                            ) [ExprRegular]
+                                                                                                          ) [DesignatorArr]
+                                                                                                        ) [FactorDesignator]
+                                                                                                      ) [TermMul]
+                                                                                                    ) [ExprRegular]
+                                                                                                  ) [DesignatorStatementAssign]
+                                                                                                ) [StatementDesignator]
+                                                                                              ) [StatementListNotEmpty]
+                                                                                              PrintStatement(
+                                                                                                ExprRegular(
+                                                                                                  TermNoMul(
+                                                                                                    FactorDesignator(
+                                                                                                      DesignatorIdent(
+                                                                                                       bodovi
+                                                                                                      ) [DesignatorIdent]
+                                                                                                    ) [FactorDesignator]
+                                                                                                  ) [TermNoMul]
+                                                                                                ) [ExprRegular]
+                                                                                              ) [PrintStatement]
+                                                                                            ) [StatementListNotEmpty]
+                                                                                            PrintStatement(
+                                                                                              ExprRegular(
+                                                                                                TermNoMul(
+                                                                                                  FactorDesignator(
+                                                                                                    DesignatorIdent(
+                                                                                                     eol
+                                                                                                    ) [DesignatorIdent]
+                                                                                                  ) [FactorDesignator]
+                                                                                                ) [TermNoMul]
+                                                                                              ) [ExprRegular]
+                                                                                            ) [PrintStatement]
+                                                                                          ) [StatementListNotEmpty]
+                                                                                          PrintStatement(
+                                                                                            ExprRegular(
+                                                                                              TermNoMul(
+                                                                                                FactorDesignator(
+                                                                                                  DesignatorArr(
+                                                                                                    DesignatorIdent(
+                                                                                                     niz
+                                                                                                    ) [DesignatorIdent]
+                                                                                                    ExprRegular(
+                                                                                                      TermNoMul(
+                                                                                                        FactorNumber(
+                                                                                                         2
+                                                                                                        ) [FactorNumber]
+                                                                                                      ) [TermNoMul]
+                                                                                                    ) [ExprRegular]
+                                                                                                  ) [DesignatorArr]
+                                                                                                ) [FactorDesignator]
+                                                                                              ) [TermNoMul]
+                                                                                            ) [ExprRegular]
+                                                                                          ) [PrintStatement]
+                                                                                        ) [StatementListNotEmpty]
+                                                                                        PrintStatement(
+                                                                                          ExprRegular(
+                                                                                            TermNoMul(
+                                                                                              FactorDesignator(
+                                                                                                DesignatorIdent(
+                                                                                                 eol
+                                                                                                ) [DesignatorIdent]
+                                                                                              ) [FactorDesignator]
+                                                                                            ) [TermNoMul]
+                                                                                          ) [ExprRegular]
+                                                                                        ) [PrintStatement]
+                                                                                      ) [StatementListNotEmpty]
+                                                                                      StatementDesignator(
+                                                                                        DesignatorStatementAssign(
+                                                                                          DesignatorIdent(
+                                                                                           nizch
+                                                                                          ) [DesignatorIdent]
+                                                                                          Assign(
+                                                                                          ) [Assign]
+                                                                                          ExprRegular(
+                                                                                            TermNoMul(
+                                                                                              FactorNew(
+                                                                                                Type(
+                                                                                                 char
+                                                                                                ) [Type]
+                                                                                                ExprRegular(
+                                                                                                  TermNoMul(
+                                                                                                    FactorNumber(
+                                                                                                     3
+                                                                                                    ) [FactorNumber]
+                                                                                                  ) [TermNoMul]
+                                                                                                ) [ExprRegular]
+                                                                                              ) [FactorNew]
+                                                                                            ) [TermNoMul]
+                                                                                          ) [ExprRegular]
+                                                                                        ) [DesignatorStatementAssign]
+                                                                                      ) [StatementDesignator]
+                                                                                    ) [StatementListNotEmpty]
+                                                                                    StatementDesignator(
+                                                                                      DesignatorStatementAssign(
+                                                                                        DesignatorArr(
+                                                                                          DesignatorIdent(
+                                                                                           nizch
+                                                                                          ) [DesignatorIdent]
+                                                                                          ExprRegular(
+                                                                                            TermNoMul(
+                                                                                              FactorNumber(
+                                                                                               0
+                                                                                              ) [FactorNumber]
+                                                                                            ) [TermNoMul]
+                                                                                          ) [ExprRegular]
+                                                                                        ) [DesignatorArr]
+                                                                                        Assign(
+                                                                                        ) [Assign]
+                                                                                        ExprRegular(
+                                                                                          TermNoMul(
+                                                                                            FactorChar(
+                                                                                             a
+                                                                                            ) [FactorChar]
+                                                                                          ) [TermNoMul]
+                                                                                        ) [ExprRegular]
+                                                                                      ) [DesignatorStatementAssign]
+                                                                                    ) [StatementDesignator]
+                                                                                  ) [StatementListNotEmpty]
+                                                                                  StatementDesignator(
+                                                                                    DesignatorStatementAssign(
+                                                                                      DesignatorArr(
+                                                                                        DesignatorIdent(
+                                                                                         nizch
+                                                                                        ) [DesignatorIdent]
+                                                                                        ExprRegular(
+                                                                                          TermNoMul(
+                                                                                            FactorDesignator(
+                                                                                              DesignatorIdent(
+                                                                                               jedan
+                                                                                              ) [DesignatorIdent]
+                                                                                            ) [FactorDesignator]
+                                                                                          ) [TermNoMul]
+                                                                                        ) [ExprRegular]
+                                                                                      ) [DesignatorArr]
+                                                                                      Assign(
+                                                                                      ) [Assign]
+                                                                                      ExprRegular(
+                                                                                        TermNoMul(
+                                                                                          FactorChar(
+                                                                                           b
+                                                                                          ) [FactorChar]
+                                                                                        ) [TermNoMul]
+                                                                                      ) [ExprRegular]
+                                                                                    ) [DesignatorStatementAssign]
+                                                                                  ) [StatementDesignator]
+                                                                                ) [StatementListNotEmpty]
+                                                                                StatementDesignator(
+                                                                                  DesignatorStatementAssign(
+                                                                                    DesignatorArr(
+                                                                                      DesignatorIdent(
+                                                                                       nizch
+                                                                                      ) [DesignatorIdent]
+                                                                                      ExprAdd(
+                                                                                        ExprRegular(
+                                                                                          TermNoMul(
+                                                                                            FactorDesignator(
+                                                                                              DesignatorIdent(
+                                                                                               pet
+                                                                                              ) [DesignatorIdent]
+                                                                                            ) [FactorDesignator]
+                                                                                          ) [TermNoMul]
+                                                                                        ) [ExprRegular]
+                                                                                        Minus(
+                                                                                        ) [Minus]
+                                                                                        TermNoMul(
+                                                                                          FactorNumber(
+                                                                                           3
+                                                                                          ) [FactorNumber]
+                                                                                        ) [TermNoMul]
+                                                                                      ) [ExprAdd]
+                                                                                    ) [DesignatorArr]
+                                                                                    Assign(
+                                                                                    ) [Assign]
+                                                                                    ExprRegular(
+                                                                                      TermNoMul(
+                                                                                        FactorChar(
+                                                                                         c
+                                                                                        ) [FactorChar]
+                                                                                      ) [TermNoMul]
+                                                                                    ) [ExprRegular]
+                                                                                  ) [DesignatorStatementAssign]
+                                                                                ) [StatementDesignator]
+                                                                              ) [StatementListNotEmpty]
+                                                                              PrintStatement(
+                                                                                ExprRegular(
+                                                                                  TermNoMul(
+                                                                                    FactorDesignator(
+                                                                                      DesignatorArr(
+                                                                                        DesignatorIdent(
+                                                                                         nizch
+                                                                                        ) [DesignatorIdent]
+                                                                                        ExprRegular(
+                                                                                          TermNoMul(
+                                                                                            FactorNumber(
+                                                                                             1
+                                                                                            ) [FactorNumber]
+                                                                                          ) [TermNoMul]
+                                                                                        ) [ExprRegular]
+                                                                                      ) [DesignatorArr]
+                                                                                    ) [FactorDesignator]
+                                                                                  ) [TermNoMul]
+                                                                                ) [ExprRegular]
+                                                                              ) [PrintStatement]
+                                                                            ) [StatementListNotEmpty]
+                                                                            PrintStatement(
+                                                                              ExprRegular(
+                                                                                TermNoMul(
+                                                                                  FactorDesignator(
+                                                                                    DesignatorIdent(
+                                                                                     eol
+                                                                                    ) [DesignatorIdent]
+                                                                                  ) [FactorDesignator]
+                                                                                ) [TermNoMul]
+                                                                              ) [ExprRegular]
+                                                                            ) [PrintStatement]
+                                                                          ) [StatementListNotEmpty]
+                                                                          PrintStatement(
+                                                                            ExprRegular(
+                                                                              TermNoMul(
+                                                                                FactorDesignator(
+                                                                                  DesignatorArr(
+                                                                                    DesignatorIdent(
+                                                                                     nizch
+                                                                                    ) [DesignatorIdent]
+                                                                                    ExprRegular(
+                                                                                      TermMul(
+                                                                                        TermNoMul(
+                                                                                          FactorDesignator(
+                                                                                            DesignatorIdent(
+                                                                                             jedan
+                                                                                            ) [DesignatorIdent]
+                                                                                          ) [FactorDesignator]
+                                                                                        ) [TermNoMul]
+                                                                                        Mul(
+                                                                                        ) [Mul]
+                                                                                        FactorNumber(
+                                                                                         2
+                                                                                        ) [FactorNumber]
+                                                                                      ) [TermMul]
+                                                                                    ) [ExprRegular]
+                                                                                  ) [DesignatorArr]
+                                                                                ) [FactorDesignator]
+                                                                              ) [TermNoMul]
+                                                                            ) [ExprRegular]
+                                                                          ) [PrintStatement]
+                                                                        ) [StatementListNotEmpty]
+                                                                        PrintStatement(
+                                                                          ExprRegular(
+                                                                            TermNoMul(
+                                                                              FactorDesignator(
+                                                                                DesignatorIdent(
+                                                                                 eol
+                                                                                ) [DesignatorIdent]
+                                                                              ) [FactorDesignator]
+                                                                            ) [TermNoMul]
+                                                                          ) [ExprRegular]
+                                                                        ) [PrintStatement]
+                                                                      ) [StatementListNotEmpty]
+                                                                      PrintStatement(
+                                                                        ExprRegular(
+                                                                          TermNoMul(
+                                                                            FactorFunc(
+                                                                              DesignatorIdent(
+                                                                               ord
+                                                                              ) [DesignatorIdent]
+                                                                              ActParsNotEmpty(
+                                                                                ActParsExpr(
+                                                                                  ExprRegular(
+                                                                                    TermNoMul(
+                                                                                      FactorDesignator(
+                                                                                        DesignatorArr(
+                                                                                          DesignatorIdent(
+                                                                                           nizch
+                                                                                          ) [DesignatorIdent]
+                                                                                          ExprRegular(
+                                                                                            TermNoMul(
+                                                                                              FactorNumber(
+                                                                                               0
+                                                                                              ) [FactorNumber]
+                                                                                            ) [TermNoMul]
+                                                                                          ) [ExprRegular]
+                                                                                        ) [DesignatorArr]
+                                                                                      ) [FactorDesignator]
+                                                                                    ) [TermNoMul]
+                                                                                  ) [ExprRegular]
+                                                                                ) [ActParsExpr]
+                                                                              ) [ActParsNotEmpty]
+                                                                            ) [FactorFunc]
+                                                                          ) [TermNoMul]
+                                                                        ) [ExprRegular]
+                                                                      ) [PrintStatement]
+                                                                    ) [StatementListNotEmpty]
+                                                                    StatementDesignator(
+                                                                      DesignatorStatementAssign(
+                                                                        DesignatorIdent(
+                                                                         a
+                                                                        ) [DesignatorIdent]
+                                                                        Assign(
+                                                                        ) [Assign]
+                                                                        ExprRegular(
+                                                                          TermNoMul(
+                                                                            FactorNumber(
+                                                                             1
+                                                                            ) [FactorNumber]
+                                                                          ) [TermNoMul]
+                                                                        ) [ExprRegular]
+                                                                      ) [DesignatorStatementAssign]
+                                                                    ) [StatementDesignator]
+                                                                  ) [StatementListNotEmpty]
+                                                                  ReadStatement(
+                                                                    DesignatorIdent(
+                                                                     bodovi
+                                                                    ) [DesignatorIdent]
+                                                                  ) [ReadStatement]
+                                                                ) [StatementListNotEmpty]
+                                                                StatementDesignator(
+                                                                  DesignatorStatementAssign(
+                                                                    DesignatorIdent(
+                                                                     bodovi
+                                                                    ) [DesignatorIdent]
+                                                                    Assign(
+                                                                    ) [Assign]
+                                                                    ExprAdd(
+                                                                      ExprAdd(
+                                                                        ExprMinus(
+                                                                          TermNoMul(
+                                                                            FactorDesignator(
+                                                                              DesignatorIdent(
+                                                                               bodovi
+                                                                              ) [DesignatorIdent]
+                                                                            ) [FactorDesignator]
+                                                                          ) [TermNoMul]
+                                                                        ) [ExprMinus]
+                                                                        Plus(
+                                                                        ) [Plus]
+                                                                        TermMul(
+                                                                          TermNoMul(
+                                                                            FactorParen(
+                                                                              ExprAdd(
+                                                                                ExprRegular(
+                                                                                  TermMul(
+                                                                                    TermMul(
+                                                                                      TermNoMul(
+                                                                                        FactorDesignator(
+                                                                                          DesignatorIdent(
+                                                                                           pet
+                                                                                          ) [DesignatorIdent]
+                                                                                        ) [FactorDesignator]
+                                                                                      ) [TermNoMul]
+                                                                                      Mul(
+                                                                                      ) [Mul]
+                                                                                      FactorDesignator(
+                                                                                        DesignatorIdent(
+                                                                                         a
+                                                                                        ) [DesignatorIdent]
+                                                                                      ) [FactorDesignator]
+                                                                                    ) [TermMul]
+                                                                                    Div(
+                                                                                    ) [Div]
+                                                                                    FactorNumber(
+                                                                                     2
+                                                                                    ) [FactorNumber]
+                                                                                  ) [TermMul]
+                                                                                ) [ExprRegular]
+                                                                                Minus(
+                                                                                ) [Minus]
+                                                                                TermNoMul(
+                                                                                  FactorDesignator(
+                                                                                    DesignatorIdent(
+                                                                                     nula
+                                                                                    ) [DesignatorIdent]
+                                                                                  ) [FactorDesignator]
+                                                                                ) [TermNoMul]
+                                                                              ) [ExprAdd]
+                                                                            ) [FactorParen]
+                                                                          ) [TermNoMul]
+                                                                          Mul(
+                                                                          ) [Mul]
+                                                                          FactorDesignator(
+                                                                            DesignatorIdent(
+                                                                             bodovi
+                                                                            ) [DesignatorIdent]
+                                                                          ) [FactorDesignator]
+                                                                        ) [TermMul]
+                                                                      ) [ExprAdd]
+                                                                      Minus(
+                                                                      ) [Minus]
+                                                                      TermNoMul(
+                                                                        FactorParen(
+                                                                          ExprAdd(
+                                                                            ExprAdd(
+                                                                              ExprRegular(
+                                                                                TermMul(
+                                                                                  TermNoMul(
+                                                                                    FactorNumber(
+                                                                                     3
+                                                                                    ) [FactorNumber]
+                                                                                  ) [TermNoMul]
+                                                                                  Mod(
+                                                                                  ) [Mod]
+                                                                                  FactorNumber(
+                                                                                   2
+                                                                                  ) [FactorNumber]
+                                                                                ) [TermMul]
+                                                                              ) [ExprRegular]
+                                                                              Plus(
+                                                                              ) [Plus]
+                                                                              TermMul(
+                                                                                TermNoMul(
+                                                                                  FactorNumber(
+                                                                                   3
+                                                                                  ) [FactorNumber]
+                                                                                ) [TermNoMul]
+                                                                                Mul(
+                                                                                ) [Mul]
+                                                                                FactorNumber(
+                                                                                 2
+                                                                                ) [FactorNumber]
+                                                                              ) [TermMul]
+                                                                            ) [ExprAdd]
+                                                                            Minus(
+                                                                            ) [Minus]
+                                                                            TermNoMul(
+                                                                              FactorNumber(
+                                                                               7
+                                                                              ) [FactorNumber]
+                                                                            ) [TermNoMul]
+                                                                          ) [ExprAdd]
+                                                                        ) [FactorParen]
+                                                                      ) [TermNoMul]
+                                                                    ) [ExprAdd]
+                                                                  ) [DesignatorStatementAssign]
+                                                                ) [StatementDesignator]
+                                                              ) [StatementListNotEmpty]
+                                                              PrintStatement(
+                                                                ExprRegular(
+                                                                  TermNoMul(
+                                                                    FactorDesignator(
+                                                                      DesignatorIdent(
+                                                                       bodovi
+                                                                      ) [DesignatorIdent]
+                                                                    ) [FactorDesignator]
+                                                                  ) [TermNoMul]
+                                                                ) [ExprRegular]
+                                                              ) [PrintStatement]
+                                                            ) [StatementListNotEmpty]
+                                                            StatementDesignator(
+                                                              DesignatorStatementAssign(
+                                                                DesignatorArr(
+                                                                  DesignatorIdent(
+                                                                   niz
+                                                                  ) [DesignatorIdent]
+                                                                  ExprRegular(
+                                                                    TermNoMul(
+                                                                      FactorNumber(
+                                                                       0
+                                                                      ) [FactorNumber]
+                                                                    ) [TermNoMul]
+                                                                  ) [ExprRegular]
+                                                                ) [DesignatorArr]
+                                                                Assign(
+                                                                ) [Assign]
+                                                                ExprRegular(
+                                                                  TermNoMul(
+                                                                    FactorNumber(
+                                                                     1
+                                                                    ) [FactorNumber]
+                                                                  ) [TermNoMul]
+                                                                ) [ExprRegular]
+                                                              ) [DesignatorStatementAssign]
+                                                            ) [StatementDesignator]
+                                                          ) [StatementListNotEmpty]
+                                                          StatementDesignator(
+                                                            DesignatorStatementAssign(
+                                                              DesignatorArr(
+                                                                DesignatorIdent(
+                                                                 niz
+                                                                ) [DesignatorIdent]
+                                                                ExprRegular(
+                                                                  TermNoMul(
+                                                                    FactorNumber(
+                                                                     1
+                                                                    ) [FactorNumber]
+                                                                  ) [TermNoMul]
+                                                                ) [ExprRegular]
+                                                              ) [DesignatorArr]
+                                                              Assign(
+                                                              ) [Assign]
+                                                              ExprRegular(
+                                                                TermNoMul(
+                                                                  FactorNumber(
+                                                                   2
+                                                                  ) [FactorNumber]
+                                                                ) [TermNoMul]
+                                                              ) [ExprRegular]
+                                                            ) [DesignatorStatementAssign]
+                                                          ) [StatementDesignator]
+                                                        ) [StatementListNotEmpty]
+                                                        StatementDesignator(
+                                                          DesignatorStatementAssign(
+                                                            DesignatorArr(
+                                                              DesignatorIdent(
+                                                               niz
+                                                              ) [DesignatorIdent]
+                                                              ExprRegular(
+                                                                TermNoMul(
+                                                                  FactorNumber(
+                                                                   2
+                                                                  ) [FactorNumber]
+                                                                ) [TermNoMul]
+                                                              ) [ExprRegular]
+                                                            ) [DesignatorArr]
+                                                            Assign(
+                                                            ) [Assign]
+                                                            ExprRegular(
+                                                              TermNoMul(
+                                                                FactorNumber(
+                                                                 3
+                                                                ) [FactorNumber]
+                                                              ) [TermNoMul]
+                                                            ) [ExprRegular]
+                                                          ) [DesignatorStatementAssign]
+                                                        ) [StatementDesignator]
+                                                      ) [StatementListNotEmpty]
+                                                      StatementDesignator(
+                                                        DesignatorStatementAssign(
+                                                          DesignatorIdent(
+                                                           s1
+                                                          ) [DesignatorIdent]
+                                                          Assign(
+                                                          ) [Assign]
+                                                          ExprRegular(
+                                                            TermNoMul(
+                                                              FactorNew(
+                                                                Type(
+                                                                 set
+                                                                ) [Type]
+                                                                ExprRegular(
+                                                                  TermNoMul(
+                                                                    FactorNumber(
+                                                                     5
+                                                                    ) [FactorNumber]
+                                                                  ) [TermNoMul]
+                                                                ) [ExprRegular]
+                                                              ) [FactorNew]
+                                                            ) [TermNoMul]
+                                                          ) [ExprRegular]
+                                                        ) [DesignatorStatementAssign]
+                                                      ) [StatementDesignator]
+                                                    ) [StatementListNotEmpty]
+                                                    StatementDesignator(
+                                                      DesignatorStatementAssign(
+                                                        DesignatorIdent(
+                                                         s2
+                                                        ) [DesignatorIdent]
+                                                        Assign(
+                                                        ) [Assign]
+                                                        ExprRegular(
+                                                          TermNoMul(
+                                                            FactorNew(
+                                                              Type(
+                                                               set
+                                                              ) [Type]
+                                                              ExprRegular(
+                                                                TermNoMul(
+                                                                  FactorNumber(
+                                                                   5
+                                                                  ) [FactorNumber]
+                                                                ) [TermNoMul]
+                                                              ) [ExprRegular]
+                                                            ) [FactorNew]
+                                                          ) [TermNoMul]
+                                                        ) [ExprRegular]
+                                                      ) [DesignatorStatementAssign]
+                                                    ) [StatementDesignator]
+                                                  ) [StatementListNotEmpty]
+                                                  StatementDesignator(
+                                                    DesignatorStatementAssign(
+                                                      DesignatorIdent(
+                                                       s3
+                                                      ) [DesignatorIdent]
+                                                      Assign(
+                                                      ) [Assign]
+                                                      ExprRegular(
+                                                        TermNoMul(
+                                                          FactorNew(
+                                                            Type(
+                                                             set
+                                                            ) [Type]
+                                                            ExprRegular(
+                                                              TermNoMul(
+                                                                FactorNumber(
+                                                                 10
+                                                                ) [FactorNumber]
+                                                              ) [TermNoMul]
+                                                            ) [ExprRegular]
+                                                          ) [FactorNew]
+                                                        ) [TermNoMul]
+                                                      ) [ExprRegular]
+                                                    ) [DesignatorStatementAssign]
+                                                  ) [StatementDesignator]
+                                                ) [StatementListNotEmpty]
+                                                StatementDesignator(
+                                                  DesignatorStatementFunc(
+                                                    DesignatorIdent(
+                                                     addAll
+                                                    ) [DesignatorIdent]
+                                                    ActParsNotEmpty(
+                                                      ActParsExprList(
+                                                        ActParsExpr(
+                                                          ExprRegular(
+                                                            TermNoMul(
+                                                              FactorDesignator(
+                                                                DesignatorIdent(
+                                                                 s1
+                                                                ) [DesignatorIdent]
+                                                              ) [FactorDesignator]
+                                                            ) [TermNoMul]
+                                                          ) [ExprRegular]
+                                                        ) [ActParsExpr]
+                                                        ExprRegular(
+                                                          TermNoMul(
+                                                            FactorDesignator(
+                                                              DesignatorIdent(
+                                                               niz
+                                                              ) [DesignatorIdent]
+                                                            ) [FactorDesignator]
+                                                          ) [TermNoMul]
+                                                        ) [ExprRegular]
+                                                      ) [ActParsExprList]
+                                                    ) [ActParsNotEmpty]
+                                                  ) [DesignatorStatementFunc]
+                                                ) [StatementDesignator]
+                                              ) [StatementListNotEmpty]
+                                              StatementDesignator(
+                                                DesignatorStatementFunc(
+                                                  DesignatorIdent(
+                                                   add
+                                                  ) [DesignatorIdent]
+                                                  ActParsNotEmpty(
+                                                    ActParsExprList(
+                                                      ActParsExpr(
+                                                        ExprRegular(
+                                                          TermNoMul(
+                                                            FactorDesignator(
+                                                              DesignatorIdent(
+                                                               s2
+                                                              ) [DesignatorIdent]
+                                                            ) [FactorDesignator]
+                                                          ) [TermNoMul]
+                                                        ) [ExprRegular]
+                                                      ) [ActParsExpr]
+                                                      ExprRegular(
+                                                        TermNoMul(
+                                                          FactorNumber(
+                                                           3
+                                                          ) [FactorNumber]
+                                                        ) [TermNoMul]
+                                                      ) [ExprRegular]
+                                                    ) [ActParsExprList]
+                                                  ) [ActParsNotEmpty]
+                                                ) [DesignatorStatementFunc]
+                                              ) [StatementDesignator]
+                                            ) [StatementListNotEmpty]
+                                            StatementDesignator(
+                                              DesignatorStatementFunc(
+                                                DesignatorIdent(
+                                                 add
+                                                ) [DesignatorIdent]
+                                                ActParsNotEmpty(
+                                                  ActParsExprList(
+                                                    ActParsExpr(
+                                                      ExprRegular(
+                                                        TermNoMul(
+                                                          FactorDesignator(
+                                                            DesignatorIdent(
+                                                             s2
+                                                            ) [DesignatorIdent]
+                                                          ) [FactorDesignator]
+                                                        ) [TermNoMul]
+                                                      ) [ExprRegular]
+                                                    ) [ActParsExpr]
+                                                    ExprRegular(
+                                                      TermNoMul(
+                                                        FactorNumber(
+                                                         4
+                                                        ) [FactorNumber]
+                                                      ) [TermNoMul]
+                                                    ) [ExprRegular]
+                                                  ) [ActParsExprList]
+                                                ) [ActParsNotEmpty]
+                                              ) [DesignatorStatementFunc]
+                                            ) [StatementDesignator]
+                                          ) [StatementListNotEmpty]
+                                          StatementDesignator(
+                                            DesignatorStatementFunc(
+                                              DesignatorIdent(
+                                               add
+                                              ) [DesignatorIdent]
+                                              ActParsNotEmpty(
+                                                ActParsExprList(
+                                                  ActParsExpr(
+                                                    ExprRegular(
+                                                      TermNoMul(
+                                                        FactorDesignator(
+                                                          DesignatorIdent(
+                                                           s2
+                                                          ) [DesignatorIdent]
+                                                        ) [FactorDesignator]
+                                                      ) [TermNoMul]
+                                                    ) [ExprRegular]
+                                                  ) [ActParsExpr]
+                                                  ExprRegular(
+                                                    TermNoMul(
+                                                      FactorNumber(
+                                                       5
+                                                      ) [FactorNumber]
+                                                    ) [TermNoMul]
+                                                  ) [ExprRegular]
+                                                ) [ActParsExprList]
+                                              ) [ActParsNotEmpty]
+                                            ) [DesignatorStatementFunc]
+                                          ) [StatementDesignator]
+                                        ) [StatementListNotEmpty]
+                                        StatementDesignator(
+                                          DesignatorStatementSet(
+                                            DesignatorIdent(
+                                             s3
+                                            ) [DesignatorIdent]
+                                            Assign(
+                                            ) [Assign]
+                                            DesignatorIdent(
+                                             s1
+                                            ) [DesignatorIdent]
+                                            Union(
+                                            ) [Union]
+                                            DesignatorIdent(
+                                             s2
+                                            ) [DesignatorIdent]
+                                          ) [DesignatorStatementSet]
+                                        ) [StatementDesignator]
+                                      ) [StatementListNotEmpty]
+                                      PrintStatement(
+                                        ExprRegular(
+                                          TermNoMul(
+                                            FactorDesignator(
+                                              DesignatorIdent(
+                                               s3
+                                              ) [DesignatorIdent]
+                                            ) [FactorDesignator]
+                                          ) [TermNoMul]
+                                        ) [ExprRegular]
+                                      ) [PrintStatement]
+                                    ) [StatementListNotEmpty]
+                                    PrintStatement(
+                                      ExprRegular(
+                                        TermNoMul(
+                                          FactorDesignator(
+                                            DesignatorIdent(
+                                             eol
+                                            ) [DesignatorIdent]
+                                          ) [FactorDesignator]
+                                        ) [TermNoMul]
+                                      ) [ExprRegular]
+                                    ) [PrintStatement]
+                                  ) [StatementListNotEmpty]
+                                  StatementDesignator(
+                                    DesignatorStatementAssign(
+                                      DesignatorArr(
+                                        DesignatorIdent(
+                                         niz
+                                        ) [DesignatorIdent]
+                                        ExprRegular(
+                                          TermNoMul(
+                                            FactorNumber(
+                                             0
+                                            ) [FactorNumber]
+                                          ) [TermNoMul]
+                                        ) [ExprRegular]
+                                      ) [DesignatorArr]
+                                      Assign(
+                                      ) [Assign]
+                                      ExprRegular(
+                                        TermNoMul(
+                                          FactorNumber(
+                                           5
+                                          ) [FactorNumber]
+                                        ) [TermNoMul]
+                                      ) [ExprRegular]
+                                    ) [DesignatorStatementAssign]
+                                  ) [StatementDesignator]
+                                ) [StatementListNotEmpty]
+                                StatementDesignator(
+                                  DesignatorStatementAssign(
+                                    DesignatorArr(
+                                      DesignatorIdent(
+                                       niz
+                                      ) [DesignatorIdent]
+                                      ExprRegular(
+                                        TermNoMul(
+                                          FactorNumber(
+                                           1
+                                          ) [FactorNumber]
+                                        ) [TermNoMul]
+                                      ) [ExprRegular]
+                                    ) [DesignatorArr]
+                                    Assign(
+                                    ) [Assign]
+                                    ExprRegular(
+                                      TermNoMul(
+                                        FactorNumber(
+                                         5
+                                        ) [FactorNumber]
+                                      ) [TermNoMul]
+                                    ) [ExprRegular]
+                                  ) [DesignatorStatementAssign]
+                                ) [StatementDesignator]
+                              ) [StatementListNotEmpty]
+                              StatementDesignator(
+                                DesignatorStatementAssign(
+                                  DesignatorArr(
+                                    DesignatorIdent(
+                                     niz
+                                    ) [DesignatorIdent]
+                                    ExprRegular(
+                                      TermNoMul(
+                                        FactorNumber(
+                                         2
+                                        ) [FactorNumber]
+                                      ) [TermNoMul]
+                                    ) [ExprRegular]
+                                  ) [DesignatorArr]
+                                  Assign(
+                                  ) [Assign]
+                                  ExprRegular(
+                                    TermNoMul(
+                                      FactorNumber(
+                                       10
+                                      ) [FactorNumber]
+                                    ) [TermNoMul]
+                                  ) [ExprRegular]
+                                ) [DesignatorStatementAssign]
+                              ) [StatementDesignator]
+                            ) [StatementListNotEmpty]
+                            StatementDesignator(
+                              DesignatorStatementAssign(
+                                DesignatorIdent(
+                                 s1
+                                ) [DesignatorIdent]
+                                Assign(
+                                ) [Assign]
+                                ExprRegular(
+                                  TermNoMul(
+                                    FactorNew(
+                                      Type(
+                                       set
+                                      ) [Type]
+                                      ExprRegular(
+                                        TermNoMul(
+                                          FactorNumber(
+                                           5
+                                          ) [FactorNumber]
+                                        ) [TermNoMul]
+                                      ) [ExprRegular]
+                                    ) [FactorNew]
+                                  ) [TermNoMul]
+                                ) [ExprRegular]
+                              ) [DesignatorStatementAssign]
+                            ) [StatementDesignator]
+                          ) [StatementListNotEmpty]
+                          StatementDesignator(
+                            DesignatorStatementAssign(
+                              DesignatorIdent(
+                               s2
+                              ) [DesignatorIdent]
+                              Assign(
+                              ) [Assign]
+                              ExprRegular(
+                                TermNoMul(
+                                  FactorNew(
+                                    Type(
+                                     set
+                                    ) [Type]
+                                    ExprRegular(
+                                      TermNoMul(
+                                        FactorNumber(
+                                         5
+                                        ) [FactorNumber]
+                                      ) [TermNoMul]
+                                    ) [ExprRegular]
+                                  ) [FactorNew]
+                                ) [TermNoMul]
+                              ) [ExprRegular]
+                            ) [DesignatorStatementAssign]
+                          ) [StatementDesignator]
+                        ) [StatementListNotEmpty]
+                        StatementDesignator(
+                          DesignatorStatementAssign(
+                            DesignatorIdent(
+                             s3
+                            ) [DesignatorIdent]
+                            Assign(
+                            ) [Assign]
+                            ExprRegular(
+                              TermNoMul(
+                                FactorNew(
+                                  Type(
+                                   set
+                                  ) [Type]
+                                  ExprRegular(
+                                    TermNoMul(
+                                      FactorNumber(
+                                       10
+                                      ) [FactorNumber]
+                                    ) [TermNoMul]
+                                  ) [ExprRegular]
+                                ) [FactorNew]
+                              ) [TermNoMul]
+                            ) [ExprRegular]
+                          ) [DesignatorStatementAssign]
+                        ) [StatementDesignator]
+                      ) [StatementListNotEmpty]
+                      StatementDesignator(
+                        DesignatorStatementFunc(
+                          DesignatorIdent(
+                           addAll
+                          ) [DesignatorIdent]
+                          ActParsNotEmpty(
+                            ActParsExprList(
+                              ActParsExpr(
+                                ExprRegular(
+                                  TermNoMul(
+                                    FactorDesignator(
+                                      DesignatorIdent(
+                                       s1
+                                      ) [DesignatorIdent]
+                                    ) [FactorDesignator]
+                                  ) [TermNoMul]
+                                ) [ExprRegular]
+                              ) [ActParsExpr]
+                              ExprRegular(
+                                TermNoMul(
+                                  FactorDesignator(
+                                    DesignatorIdent(
+                                     niz
+                                    ) [DesignatorIdent]
+                                  ) [FactorDesignator]
+                                ) [TermNoMul]
+                              ) [ExprRegular]
+                            ) [ActParsExprList]
+                          ) [ActParsNotEmpty]
+                        ) [DesignatorStatementFunc]
+                      ) [StatementDesignator]
+                    ) [StatementListNotEmpty]
+                    ReadStatement(
+                      DesignatorIdent(
+                       temp
+                      ) [DesignatorIdent]
+                    ) [ReadStatement]
+                  ) [StatementListNotEmpty]
+                  StatementDesignator(
+                    DesignatorStatementFunc(
+                      DesignatorIdent(
+                       add
+                      ) [DesignatorIdent]
+                      ActParsNotEmpty(
+                        ActParsExprList(
+                          ActParsExpr(
+                            ExprRegular(
+                              TermNoMul(
+                                FactorDesignator(
+                                  DesignatorIdent(
+                                   s2
+                                  ) [DesignatorIdent]
+                                ) [FactorDesignator]
+                              ) [TermNoMul]
+                            ) [ExprRegular]
+                          ) [ActParsExpr]
+                          ExprRegular(
+                            TermNoMul(
+                              FactorDesignator(
+                                DesignatorIdent(
+                                 temp
+                                ) [DesignatorIdent]
+                              ) [FactorDesignator]
+                            ) [TermNoMul]
+                          ) [ExprRegular]
+                        ) [ActParsExprList]
+                      ) [ActParsNotEmpty]
+                    ) [DesignatorStatementFunc]
+                  ) [StatementDesignator]
+                ) [StatementListNotEmpty]
+                ReadStatement(
+                  DesignatorIdent(
+                   temp
+                  ) [DesignatorIdent]
+                ) [ReadStatement]
+              ) [StatementListNotEmpty]
+              StatementDesignator(
+                DesignatorStatementFunc(
+                  DesignatorIdent(
+                   add
+                  ) [DesignatorIdent]
+                  ActParsNotEmpty(
+                    ActParsExprList(
+                      ActParsExpr(
+                        ExprRegular(
+                          TermNoMul(
+                            FactorDesignator(
+                              DesignatorIdent(
+                               s2
+                              ) [DesignatorIdent]
+                            ) [FactorDesignator]
+                          ) [TermNoMul]
+                        ) [ExprRegular]
+                      ) [ActParsExpr]
+                      ExprRegular(
+                        TermNoMul(
+                          FactorDesignator(
+                            DesignatorIdent(
+                             temp
+                            ) [DesignatorIdent]
+                          ) [FactorDesignator]
+                        ) [TermNoMul]
+                      ) [ExprRegular]
+                    ) [ActParsExprList]
+                  ) [ActParsNotEmpty]
+                ) [DesignatorStatementFunc]
+              ) [StatementDesignator]
+            ) [StatementListNotEmpty]
+            ReadStatement(
+              DesignatorIdent(
+               temp
+              ) [DesignatorIdent]
+            ) [ReadStatement]
+          ) [StatementListNotEmpty]
+          StatementDesignator(
+            DesignatorStatementFunc(
+              DesignatorIdent(
+               add
+              ) [DesignatorIdent]
+              ActParsNotEmpty(
+                ActParsExprList(
+                  ActParsExpr(
+                    ExprRegular(
+                      TermNoMul(
+                        FactorDesignator(
+                          DesignatorIdent(
+                           s2
+                          ) [DesignatorIdent]
+                        ) [FactorDesignator]
+                      ) [TermNoMul]
+                    ) [ExprRegular]
+                  ) [ActParsExpr]
+                  ExprRegular(
+                    TermNoMul(
+                      FactorDesignator(
+                        DesignatorIdent(
+                         temp
+                        ) [DesignatorIdent]
+                      ) [FactorDesignator]
+                    ) [TermNoMul]
+                  ) [ExprRegular]
+                ) [ActParsExprList]
+              ) [ActParsNotEmpty]
+            ) [DesignatorStatementFunc]
+          ) [StatementDesignator]
+        ) [StatementListNotEmpty]
+        StatementDesignator(
+          DesignatorStatementSet(
+            DesignatorIdent(
+             s3
+            ) [DesignatorIdent]
+            Assign(
+            ) [Assign]
+            DesignatorIdent(
+             s1
+            ) [DesignatorIdent]
+            Union(
+            ) [Union]
+            DesignatorIdent(
+             s2
+            ) [DesignatorIdent]
+          ) [DesignatorStatementSet]
+        ) [StatementDesignator]
+      ) [StatementListNotEmpty]
+      PrintStatement(
+        ExprRegular(
+          TermNoMul(
+            FactorDesignator(
+              DesignatorIdent(
+               s3
+              ) [DesignatorIdent]
+            ) [FactorDesignator]
+          ) [TermNoMul]
+        ) [ExprRegular]
+      ) [PrintStatement]
+    ) [StatementListNotEmpty]
+  ) [MethodDecl]
+) [Program]
+INFO  06:49:59,199 - ===================================
+INFO  06:49:59,202 - Deklarisana konstanta nula na liniji 5
+INFO  06:49:59,202 - Deklarisana konstanta jedan na liniji 6
+INFO  06:49:59,202 - Deklarisana konstanta pet na liniji 7
+INFO  06:49:59,202 - Deklarisan niz niz na liniji 9
+INFO  06:49:59,202 - Deklarisan niz nizch na liniji 10
+INFO  06:49:59,202 - Deklarisana promenljiva a na liniji 12
+INFO  06:49:59,202 - Deklarisana promenljiva s2 na liniji 4
+INFO  06:49:59,202 - Deklarisana promenljiva s3 na liniji 4
+INFO  06:49:59,202 - Deklarisana promenljiva s1 na liniji 14
+INFO  06:49:59,202 - Pocetak definicije funkcije main na liniji 17
+INFO  06:49:59,202 - Deklarisana promenljiva bodovi na liniji 18
+INFO  06:49:59,202 - Deklarisana promenljiva temp na liniji 19
+INFO  06:49:59,203 -  Print count calls = 15
+INFO  06:49:59,204 -  Deklarisanih promenljivih ima = 8
+INFO  06:49:59,204 -  Deklarisanih konstanti ima = 3
+INFO  06:49:59,204 - ===================================
+INFO  06:49:59,210 - Parsiranje uspesno zavrseno!

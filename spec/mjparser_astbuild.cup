@@ -1,0 +1,257 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+
+parser code {:
+	
+	boolean errorDetected = false;
+	
+	Logger log = Logger.getLogger(getClass());
+   
+   
+    // slede redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+    public void syntax_error(Symbol cur_token) {
+        report_error("\nSintaksna greska", cur_token);
+    }
+  
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+    }
+
+    public void report_error(String message, Object info) {
+    	errorDetected = true;
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+    
+    public void report_info(String message, Object info) {
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.info(msg.toString());
+    }
+    
+:}
+
+scan with {:
+	Symbol s = this.getScanner().next_token();
+	if (s != null && s.value != null) 
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+
+terminal PROG, LBRACE, RBRACE, CONST, ASSIGN, LSBRACKET, RSBRACKET, COMMA, SEMI, VOID, LPAREN, RPAREN;
+terminal READ, PRINT, INC, DEC, NEW;
+terminal PLUS, MINUS, MUL, DIV, MOD, UNION;
+terminal Integer NUMBER;
+terminal String IDENT;
+terminal Character CHAR;
+terminal Boolean BOOL;
+
+nonterminal Program Program;
+nonterminal ProgDeclList ProgDeclList;
+nonterminal ConstVal ConstVal;
+nonterminal VarDecl VarDecl;
+nonterminal VarList VarList;
+nonterminal VarDeclList VarDeclList;
+nonterminal MethodDecl MethodDecl;
+nonterminal StatementList StatementList;
+nonterminal Statement Statement;
+nonterminal DesignatorStatement DesignatorStatement;
+nonterminal ActPars ActPars;
+nonterminal ActParsOption ActParsOption;
+nonterminal Epsilon Epsilon;
+nonterminal Addop Addop;
+nonterminal Mulop Mulop;
+nonterminal Setop Setop;
+nonterminal Assignop Assignop;
+
+nonterminal rs.etf.pp1.symboltable.concepts.Obj ProgName, Designator, MethodSignature, ConstDecl, ConstList;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Type, Expr, Term, Factor;
+
+Program ::= (Program) PROG ProgName:P1 ProgDeclList:P2 LBRACE MethodDecl:M3 RBRACE {: RESULT=new Program(P1, P2, M3); RESULT.setLine(P1left); :};
+
+ProgName ::= (ProgName) IDENT:progName {: RESULT=new ProgName(progName); RESULT.setLine(progNameleft); :};
+
+ProgDeclList ::= (ProgConstDecl) ProgDeclList:P1 ConstDecl:C2 {: RESULT=new ProgConstDecl(P1, C2); RESULT.setLine(P1left); :}
+				 |
+				 (ProgVarDecl) ProgDeclList:P1 VarDecl:V2 {: RESULT=new ProgVarDecl(P1, V2); RESULT.setLine(P1left); :}
+				 |
+				 (ProgNoDecl) Epsilon:E1 {: RESULT=new ProgNoDecl(E1); RESULT.setLine(E1left); :}
+				 |
+			  	 (ProgDeclError) error SEMI:l
+			     {: parser.report_info("Greska pri deklaraciji globalne promenljive (ProgDeclList)", null); :}
+			     {: parser.report_info("Izvrsen oporavak od greske do linije " + lleft, null); :} {: RESULT=new ProgDeclError(); :}
+				 ;
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ConstDecl ::= (ConstDecl) CONST Type:constType IDENT:constName ASSIGN ConstVal:C1 ConstList:C2 SEMI {: RESULT=new ConstDecl(constType, constName, C1, C2); RESULT.setLine(constTypeleft); :};
+				 
+ConstVal ::=  (ConstNum) NUMBER:numValue {: RESULT=new ConstNum(numValue); RESULT.setLine(numValueleft); :}
+			  |
+			  (ConstChar) CHAR:charValue {: RESULT=new ConstChar(charValue); RESULT.setLine(charValueleft); :}
+			  |
+			  (ConstBool) BOOL:boolValue {: RESULT=new ConstBool(boolValue); RESULT.setLine(boolValueleft); :}			  
+			  ;	
+			  
+ConstList ::= (ConstListNotEmpty) ConstList:C1 COMMA IDENT:constName ASSIGN ConstVal:constValue {: RESULT=new ConstListNotEmpty(C1, constName, constValue); RESULT.setLine(C1left); :}
+			  |
+			  (ConstListEmpty) Epsilon:E1 {: RESULT=new ConstListEmpty(E1); RESULT.setLine(E1left); :}
+			  ; 
+			  
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+
+VarDecl ::= (VarNoArrDecl) Type:varType IDENT:varName VarList:V1 SEMI {: RESULT=new VarNoArrDecl(varType, varName, V1); RESULT.setLine(varTypeleft); :}
+			|
+			(VarArrDecl) Type:arrType IDENT:arrName LSBRACKET RSBRACKET VarList:V1 SEMI {: RESULT=new VarArrDecl(arrType, arrName, V1); RESULT.setLine(arrTypeleft); :}
+			;
+		
+VarList ::= (VarNoArrList) VarList:V1 COMMA IDENT:varName {: RESULT=new VarNoArrList(V1, varName); RESULT.setLine(V1left); :}
+			|
+			(VarArrList) VarList:V1 COMMA IDENT:arrName LSBRACKET RSBRACKET {: RESULT=new VarArrList(V1, arrName); RESULT.setLine(V1left); :}
+			|
+			(EmptyVarList) Epsilon:E1 {: RESULT=new EmptyVarList(E1); RESULT.setLine(E1left); :}
+			;
+			  
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+
+MethodDecl ::= (MethodDecl) MethodSignature:M1 VarDeclList:V2 LBRACE StatementList:S3 RBRACE {: RESULT=new MethodDecl(M1, V2, S3); RESULT.setLine(M1left); :};
+
+MethodSignature ::= (MainMethodSignature) VOID IDENT:metName LPAREN RPAREN {: RESULT=new MainMethodSignature(metName); RESULT.setLine(metNameleft); :}
+					|
+				  	(MethodSignatureError) error RPAREN:l
+				    {: parser.report_info("Greska u potisu metode (MethodSignatureError)", null); :}
+				    {: parser.report_info("Izvrsen oporavak od greske do linije " + lleft, null); :} {: RESULT=new MethodSignatureError(); :}
+					;
+					
+VarDeclList ::= (VariableDeclList) VarDeclList:V1 VarDecl:V2 {: RESULT=new VariableDeclList(V1, V2); RESULT.setLine(V1left); :}
+				|
+				(VarDeclListEmpty) Epsilon:E1 {: RESULT=new VarDeclListEmpty(E1); RESULT.setLine(E1left); :}
+				;
+			  
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+	
+StatementList ::= (StatementListNotEmpty) StatementList:S1 Statement:S2 {: RESULT=new StatementListNotEmpty(S1, S2); RESULT.setLine(S1left); :}
+				  |
+				  (StatementListEmpty) Epsilon:E1 {: RESULT=new StatementListEmpty(E1); RESULT.setLine(E1left); :}
+				  ;
+				 
+Statement ::= (StatementDesignator) DesignatorStatement:D1 SEMI {: RESULT=new StatementDesignator(D1); RESULT.setLine(D1left); :}
+			  |
+			  (ReadStatement) READ LPAREN Designator:D1 RPAREN SEMI {: RESULT=new ReadStatement(D1); RESULT.setLine(D1left); :}			 
+			  |
+			  (PrintStatement) PRINT LPAREN Expr:E1 RPAREN SEMI {: RESULT=new PrintStatement(E1); RESULT.setLine(E1left); :}
+			  |
+			  (PrintStatementWithNum) PRINT LPAREN Expr:E1 COMMA NUMBER:numConst RPAREN SEMI {: RESULT=new PrintStatementWithNum(E1, numConst); RESULT.setLine(E1left); :}
+			  |
+		  	  (StatementError) error:l SEMI
+		      {: parser.report_info("Greska u iskazu (Statement)", null); :}
+		      {: parser.report_error("Izvrsen oporavak do ; u liniji " + lleft, null);  :} {: RESULT=new StatementError(); :}
+			  ;
+					 
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+
+DesignatorStatement ::= (DesignatorStatementAssign) Designator:D1 Assignop:A2 Expr:E3 {: RESULT=new DesignatorStatementAssign(D1, A2, E3); RESULT.setLine(D1left); :}
+						|
+						(DesignatorStatementFunc) Designator:D1 LPAREN ActParsOption:A2 RPAREN {: RESULT=new DesignatorStatementFunc(D1, A2); RESULT.setLine(D1left); :}
+						|
+						(DesignatorStatementInc) Designator:D1 INC {: RESULT=new DesignatorStatementInc(D1); RESULT.setLine(D1left); :}
+						|
+						(DesignatorStatementDec) Designator:D1 DEC {: RESULT=new DesignatorStatementDec(D1); RESULT.setLine(D1left); :}
+						|
+						(DesignatorStatementSet) Designator:D1 Assignop:A2 Designator:D3 Setop:S4 Designator:D5 {: RESULT=new DesignatorStatementSet(D1, A2, D3, S4, D5); RESULT.setLine(D1left); :}
+						;
+						
+Designator ::= (DesignatorIdent) IDENT:Name {: RESULT=new DesignatorIdent(Name); RESULT.setLine(Nameleft); :}
+			   |
+			   (DesignatorArr) Designator:D1 LSBRACKET Expr:E2 RSBRACKET {: RESULT=new DesignatorArr(D1, E2); RESULT.setLine(D1left); :}
+			   ;
+				 
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+			 
+Expr ::= (ExprRegular) Term:T1 {: RESULT=new ExprRegular(T1); RESULT.setLine(T1left); :}
+		 |
+		 (ExprMinus) MINUS Term:T1 {: RESULT=new ExprMinus(T1); RESULT.setLine(T1left); :}
+		 |
+		 (ExprAdd) Expr:E1 Addop:A2 Term:T3 {: RESULT=new ExprAdd(E1, A2, T3); RESULT.setLine(E1left); :}
+		 ;
+		 
+// ne sme Epsilon u ActPars jer bi to omogucilo ,Expr
+ActParsOption ::= (ActParsNotEmpty) ActPars:A1 {: RESULT=new ActParsNotEmpty(A1); RESULT.setLine(A1left); :}
+				  | 
+				  (ActParsEmpty) Epsilon:E1 {: RESULT=new ActParsEmpty(E1); RESULT.setLine(E1left); :}
+				  ;
+
+ActPars ::= (ActParsExpr) Expr:E1 {: RESULT=new ActParsExpr(E1); RESULT.setLine(E1left); :}
+			| 
+			(ActParsExprList) ActPars:A1 COMMA Expr:E2 {: RESULT=new ActParsExprList(A1, E2); RESULT.setLine(A1left); :}
+			;
+
+Term ::= (TermMul) Term:T1 Mulop:M2 Factor:F3 {: RESULT=new TermMul(T1, M2, F3); RESULT.setLine(T1left); :}
+		 |
+		 (TermNoMul) Factor:F1 {: RESULT=new TermNoMul(F1); RESULT.setLine(F1left); :}
+		 ;
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+		
+Factor ::= (FactorDesignator) Designator:D1 {: RESULT=new FactorDesignator(D1); RESULT.setLine(D1left); :}
+		   |
+		   (FactorFunc) Designator:D1 LPAREN ActParsOption:A2 RPAREN {: RESULT=new FactorFunc(D1, A2); RESULT.setLine(D1left); :}
+		   |
+		   (FactorNumber) NUMBER:N1 {: RESULT=new FactorNumber(N1); RESULT.setLine(N1left); :}
+		   |
+		   (FactorChar) CHAR:C1 {: RESULT=new FactorChar(C1); RESULT.setLine(C1left); :}
+		   |
+		   (FactorBool) BOOL:B1 {: RESULT=new FactorBool(B1); RESULT.setLine(B1left); :}
+		   |
+		   (FactorNew) NEW Type:T1 LSBRACKET Expr:E2 RSBRACKET {: RESULT=new FactorNew(T1, E2); RESULT.setLine(T1left); :}
+		   |
+		   (FactorParen) LPAREN Expr:E1 RPAREN {: RESULT=new FactorParen(E1); RESULT.setLine(E1left); :}
+		   ;
+			 
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+			  
+Type ::= (Type) IDENT:typeName {: RESULT=new Type(typeName); RESULT.setLine(typeNameleft); :};
+			 	 
+Assignop ::= (Assign) ASSIGN {: RESULT=new Assign(); :};			 	 
+
+Addop ::= (Plus) PLUS {: RESULT=new Plus(); :}
+		  |
+		  (Minus) MINUS {: RESULT=new Minus(); :}
+		  ;
+
+Mulop ::= (Mul) MUL {: RESULT=new Mul(); :}
+		  |
+		  (Div) DIV {: RESULT=new Div(); :}
+		  |
+		  (Mod) MOD {: RESULT=new Mod(); :}
+		  ;
+
+Setop ::= (Union) UNION {: RESULT=new Union(); :};
+
+Epsilon ::= (Epsilon) {: RESULT=new Epsilon(); :} /*epsilon */;
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			

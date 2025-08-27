@@ -1,0 +1,245 @@
+package rs.ac.bg.etf.pp1;
+
+import java_cup.runtime.*;
+import org.apache.log4j.*;
+import rs.ac.bg.etf.pp1.ast.*;
+
+
+parser code {:
+	
+	boolean errorDetected = false;
+	
+	Logger log = Logger.getLogger(getClass());
+   
+   
+    // slede redefinisani metodi za prijavu gresaka radi izmene teksta poruke
+     
+    public void report_fatal_error(String message, Object info) throws java.lang.Exception {
+      done_parsing();
+      report_error(message, info);
+    }
+  
+    public void syntax_error(Symbol cur_token) {
+        report_error("\nSintaksna greska", cur_token);
+    }
+  
+    public void unrecovered_syntax_error(Symbol cur_token) throws java.lang.Exception {
+        report_fatal_error("Fatalna greska, parsiranje se ne moze nastaviti", cur_token);
+    }
+
+    public void report_error(String message, Object info) {
+    	errorDetected = true;
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.error(msg.toString());
+    }
+    
+    public void report_info(String message, Object info) {
+    	StringBuilder msg = new StringBuilder(message); 
+    	if (info instanceof Symbol)
+            msg.append (" na liniji ").append(((Symbol)info).left);
+        log.info(msg.toString());
+    }
+    
+:}
+
+scan with {:
+	Symbol s = this.getScanner().next_token();
+	if (s != null && s.value != null) 
+		log.info(s.toString() + " " + s.value.toString());
+	return s;
+:}
+
+
+terminal PROG, LBRACE, RBRACE, CONST, ASSIGN, LSBRACKET, RSBRACKET, COMMA, SEMI, VOID, LPAREN, RPAREN;
+terminal READ, PRINT, INC, DEC, NEW;
+terminal PLUS, MINUS, MUL, DIV, MOD, UNION;
+terminal Integer NUMBER;
+terminal String IDENT;
+terminal Character CHAR;
+terminal Boolean BOOL;
+
+nonterminal Program, ProgDeclList, ConstVal, VarDecl, VarList, VarDeclList;
+nonterminal MethodDecl;
+nonterminal StatementList, Statement, DesignatorStatement;
+nonterminal ActPars, ActParsOption;
+nonterminal Epsilon, Addop, Mulop, Setop, Assignop;
+
+nonterminal rs.etf.pp1.symboltable.concepts.Obj ProgName, Designator, MethodSignature, ConstDecl, ConstList;
+nonterminal rs.etf.pp1.symboltable.concepts.Struct Type, Expr, Term, Factor;
+
+Program ::= (Program) PROG ProgName ProgDeclList LBRACE MethodDecl RBRACE;
+
+ProgName ::= (ProgName) IDENT:progName;
+
+ProgDeclList ::= (ProgConstDecl) ProgDeclList ConstDecl
+				 |
+				 (ProgVarDecl) ProgDeclList VarDecl
+				 |
+				 (ProgNoDecl) Epsilon
+				 |
+			  	 (ProgDeclError) error SEMI:l
+			     {: parser.report_info("Greska pri deklaraciji globalne promenljive (ProgDeclList)", null); :}
+			     {: parser.report_info("Izvrsen oporavak od greske do linije " + lleft, null); :}
+				 ;
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+ConstDecl ::= (ConstDecl) CONST Type:constType IDENT:constName ASSIGN ConstVal ConstList SEMI;
+				 
+ConstVal ::=  (ConstNum) NUMBER:numValue
+			  |
+			  (ConstChar) CHAR:charValue
+			  |
+			  (ConstBool) BOOL:boolValue			  
+			  ;	
+			  
+ConstList ::= (ConstListNotEmpty) ConstList COMMA IDENT:constName ASSIGN ConstVal:constValue
+			  |
+			  (ConstListEmpty) Epsilon
+			  ; 
+			  
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+
+VarDecl ::= (VarNoArrDecl) Type:varType IDENT:varName VarList SEMI
+			|
+			(VarArrDecl) Type:arrType IDENT:arrName LSBRACKET RSBRACKET VarList SEMI
+			;
+		
+VarList ::= (VarNoArrList) VarList COMMA IDENT:varName
+			|
+			(VarArrList) VarList COMMA IDENT:arrName LSBRACKET RSBRACKET
+			|
+			(EmptyVarList) Epsilon
+			;
+			  
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+
+MethodDecl ::= (MethodDecl) MethodSignature VarDeclList LBRACE StatementList RBRACE;
+
+MethodSignature ::= (MainMethodSignature) VOID IDENT:metName LPAREN RPAREN
+					|
+				  	(MethodSignatureError) error RPAREN:l
+				    {: parser.report_info("Greska u potisu metode (MethodSignatureError)", null); :}
+				    {: parser.report_info("Izvrsen oporavak od greske do linije " + lleft, null); :}
+					;
+					
+VarDeclList ::= (VariableDeclList) VarDeclList VarDecl
+				|
+				(VarDeclListEmpty) Epsilon
+				;
+			  
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+	
+StatementList ::= (StatementListNotEmpty) StatementList Statement
+				  |
+				  (StatementListEmpty) Epsilon
+				  ;
+				 
+Statement ::= (StatementDesignator) DesignatorStatement SEMI
+			  |
+			  (ReadStatement) READ LPAREN Designator RPAREN SEMI			 
+			  |
+			  (PrintStatement) PRINT LPAREN Expr RPAREN SEMI
+			  |
+			  (PrintStatementWithNum) PRINT LPAREN Expr COMMA NUMBER:numConst RPAREN SEMI
+			  |
+		  	  (StatementError) error:l SEMI
+		      {: parser.report_info("Greska u iskazu (Statement)", null); :}
+		      {: parser.report_error("Izvrsen oporavak do ; u liniji " + lleft, null);  :}
+			  ;
+					 
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+
+DesignatorStatement ::= (DesignatorStatementAssign) Designator Assignop Expr
+						|
+						(DesignatorStatementFunc) Designator LPAREN ActParsOption RPAREN
+						|
+						(DesignatorStatementInc) Designator INC
+						|
+						(DesignatorStatementDec) Designator DEC
+						|
+						(DesignatorStatementSet) Designator Assignop Designator Setop Designator
+						;
+						
+Designator ::= (DesignatorIdent) IDENT:Name
+			   |
+			   (DesignatorArr) Designator LSBRACKET Expr RSBRACKET
+			   ;
+				 
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+			 
+Expr ::= (ExprRegular) Term
+		 |
+		 (ExprMinus) MINUS Term
+		 |
+		 (ExprAdd) Expr Addop Term
+		 ;
+		 
+// ne sme Epsilon u ActPars jer bi to omogucilo ,Expr
+ActParsOption ::= (ActParsNotEmpty) ActPars
+				  | 
+				  (ActParsEmpty) Epsilon
+				  ;
+
+ActPars ::= (ActParsExpr) Expr
+			| 
+			(ActParsExprList) ActPars COMMA Expr
+			;
+
+Term ::= (TermMul) Term Mulop Factor
+		 |
+		 (TermNoMul) Factor
+		 ;
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////			  
+		
+Factor ::= (FactorDesignator) Designator
+		   |
+		   (FactorFunc) Designator LPAREN ActParsOption RPAREN
+		   |
+		   (FactorNumber) NUMBER
+		   |
+		   (FactorChar) CHAR
+		   |
+		   (FactorBool) BOOL
+		   |
+		   (FactorNew) NEW Type LSBRACKET Expr RSBRACKET
+		   |
+		   (FactorParen) LPAREN Expr RPAREN
+		   ;
+			 
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+			  
+Type ::= (Type) IDENT:typeName;
+			 	 
+Assignop ::= (Assign) ASSIGN;			 	 
+
+Addop ::= (Plus) PLUS
+		  |
+		  (Minus) MINUS
+		  ;
+
+Mulop ::= (Mul) MUL
+		  |
+		  (Div) DIV
+		  |
+		  (Mod) MOD
+		  ;
+
+Setop ::= (Union) UNION;
+
+Epsilon ::= (Epsilon) /*epsilon */;
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
+			
